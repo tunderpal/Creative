@@ -16,15 +16,9 @@ public class characterMovement : MonoBehaviour
 
     [Header("Bools")]
     private bool isGround;
-    private bool isTop;
-    private bool isLeft;
-    private bool isRight;
 
     [Header("Transforms")]
     public Transform groundCheck;
-    public Transform topCheck;
-    public Transform leftCheck;
-    public Transform rightCheck;
 
     [Header("Rigidbodys")]
     private Rigidbody2D rb;
@@ -32,14 +26,10 @@ public class characterMovement : MonoBehaviour
     [Header("Layermasks")]
     public LayerMask groundLayer;
 
-    [Header("Calls")]
-    crouchScript crouchCall;
-
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        crouchCall = GameObject.Find("Player").GetComponent<crouchScript>(); 
     }
 
     // Update is called once per frame
@@ -72,7 +62,7 @@ public class characterMovement : MonoBehaviour
         // Variable Jump Height
         if (Input.GetButtonUp("Jump") && rb.linearVelocity.y > 0)
         {
-            if (isGround || isTop)
+            if (isGround)
             {
                 rb.linearVelocity = new Vector2(rb.linearVelocity.x, rb.linearVelocity.y * 0.5f);
             }
@@ -90,41 +80,12 @@ public class characterMovement : MonoBehaviour
 
         if (isGround)
         {
-            crouchCall.canCrouch = false;
-
-        }
-        else if (isTop)
-        { 
-            crouchCall.canCrouch = false;
-        }
-        else if (isLeft)
-        {
-            crouchCall.canCrouch = true;
-
-        }
-        else if (isRight)
-        {
-            crouchCall.canCrouch = true;
-        }
-        else
-        {
-            crouchCall.canCrouch = false;
             coyoteTimeCounter -= Time.deltaTime;
-
         }
-
-    }
-
-    void OnTriggerEnter2D(Collider2D col)
-    {
-        Debug.Log("GameObject collided with " + col.name);
     }
 
     private void FixedUpdate()
     {
         isGround = Physics2D.OverlapCircle(groundCheck.position, checkRadius, groundLayer);
-        isTop = Physics2D.OverlapCircle(topCheck.position, checkRadius, groundLayer);
-        isLeft = Physics2D.OverlapCircle(leftCheck.position, checkRadius, groundLayer);
-        isRight = Physics2D.OverlapCircle(rightCheck.position, checkRadius, groundLayer);
     }
 }
