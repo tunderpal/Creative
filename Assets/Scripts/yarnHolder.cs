@@ -1,26 +1,28 @@
+using System.Threading;
 using UnityEngine;
 using Yarn.Unity;
 
 public class yarnHolder : MonoBehaviour
 {
     public DialogueRunner dialogue;
-
-    private bool isCollide;
     private string collideName;
+    public static bool locked;
 
     public void Update()
     {
         if (Input.GetKeyDown(KeyCode.E))
         {
             Debug.Log("Hit " + collideName);
+            locked = true;
             dialogue.StartDialogue(collideName);
         }
     }
 
-    [YarnCommand("Interact")]
-    public void Interact()
+    [YarnCommand("end_text")]
+    public static void Interact()
     {
-        Debug.Log("Hit");
+        locked = false;
+        Debug.Log("Scene over");
     }
 
     void OnTriggerStay2D(Collider2D col)
