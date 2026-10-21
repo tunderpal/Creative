@@ -79,6 +79,7 @@ public class typewriterUI : MonoBehaviour
             }
             _tmpProText.text += c;
             _tmpProText.text += leadingChar;
+            // Typewriter sfx maybe?
             yield return new WaitForSeconds(timeBtwChars);
         }
 
