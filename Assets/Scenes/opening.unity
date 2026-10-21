@@ -1274,10 +1274,10 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1534268701}
-  - component: {fileID: 1534268703}
   - component: {fileID: 1534268704}
   - component: {fileID: 1534268702}
   - component: {fileID: 1534268705}
+  - component: {fileID: 1534268706}
   m_Layer: 0
   m_Name: fg
   m_TagString: Untagged
@@ -1312,7 +1312,32 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1534268698}
   m_CullTransparentMesh: 1
---- !u!114 &1534268703
+--- !u!114 &1534268704
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1534268698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d06cc062e8810654b89b297607f15c39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::fadeOut
+--- !u!114 &1534268705
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1534268698}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18b8eb5909559c429cbbd2001ef8904, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::fade
+  image: {fileID: 1534268706}
+--- !u!114 &1534268706
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1342,31 +1367,6 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!114 &1534268704
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1534268698}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d06cc062e8810654b89b297607f15c39, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::fadeOut
---- !u!114 &1534268705
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1534268698}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: c18b8eb5909559c429cbbd2001ef8904, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::fade
-  image: {fileID: 1534268703}
 --- !u!1 &1803719363
 GameObject:
   m_ObjectHideFlags: 0

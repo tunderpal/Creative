@@ -21,7 +21,7 @@ public class fade : MonoBehaviour
         while (t < duration)
         {
             t += Time.deltaTime;
-            c.a = t / 1;
+            c.a = t / duration;
             image.color = c;
             yield return null;
         }
@@ -35,7 +35,7 @@ public class fade : MonoBehaviour
         while (t < 1)
         {
             t += Time.deltaTime;
-            c.a = t / 1f - (t / 1f);
+            c.a = 1f - (t / 1f);
             image.color = c;
             yield return null;
         }
