@@ -1264,6 +1264,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::pickup
   token: 1
+  canPick: 0
 --- !u!114 &408212985 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8309902628685535410, guid: 52571f68872914e24837210513edea1d, type: 3}
@@ -1988,7 +1989,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!114 &805351291
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3016,8 +3017,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::yarnHolder
   dialogue: {fileID: 408212985}
   countJ: 1
-  countC: 2
-  countS: 3
+  countC: 1
+  countS: 1
   actCount: 0
 --- !u!114 &1387666696
 MonoBehaviour:

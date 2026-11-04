@@ -1,5 +1,6 @@
 ﻿title: Julia1
 ---
+<<once>>
 Julia: <i>She's frantically running her pockets, trying to find something</i>
 -> Are you looking for something?
 	Julia: Trying to be smart are you? Cant find my cigs anywhere and charlie's whining isnt making it easy to concentrate on finding em.
@@ -10,4 +11,14 @@ Julia: <i>She's frantically running her pockets, trying to find something</i>
 	Julia: Oh my god shut up I'm not your kid okay, cant think proper and charlie's having another breakdown does it LOOK like im having a good time??
 	Cherry: Alright jeez sorry for checking in then-
 	<<end_text>>
+<<else>>
+Julia: <i>She's digging deeper into her bag, still looking.</i>
+<<endonce>>
+===
+title: Julia2
+position: 218,1
+---
+Julia: <i>You show her the half empty pack of cigarettes, which she swipes before you can finish giving her them.</i>
+Julia: You went and fished these out for me? I mean, I guess I appreciate it... Don't act like I owe you anything for this though... Ugh they stink like Sam's room...
+<<end_text>>
 ===
