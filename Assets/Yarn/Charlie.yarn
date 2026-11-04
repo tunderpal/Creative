@@ -1,0 +1,34 @@
+﻿title: Charlie1
+---
+<<once>>
+Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's still alive would he, does he hate us?? He has to right I mean we-
+-> Hey, hey no he- Im sure he dosen't hate us.
+    Charlie: But then... He's still there at least isn't he... What if someones finds him and he tells them, they'll
+    Cherry: No listen. Listen he, he said it was okay himself, diddn't he? He told us he dosen't hate us.
+    Charlie: <i>She sniffles a little.</i>
+    Charlie: I guess... I'm just... I'm so scared... Sam seemed so, proud of himself over this it just...
+    You wonder if it'd help to hug her, do you?
+    -> Yes
+        You give her a small hug, it seemed to calm her down a little.
+        Charlie: <i>Sniff</i> Thanks...
+        <<end_text>>
+    -> No 
+        You awkwardly look around, waiting for a moment to back off as Julia gives you a judgemental stare.
+        <<end_text>>
+-> Hey. He's gone now okay? Whats dones done.
+    Charlie: How- How can you say something like that with a straight face... We just watched- took PART in mudering someone??? Are you not even a LITTLE bit-
+    Cherry: You think im not scared too?? I had to pull the branch down while listening to Weasel beg us not to that while time I cant stop thinking about it for a SECOND.
+    Cherry: But its done. We can't get him back, so we have to move on.
+    Charlie: <i>She looks at you, not panicing anymore but more frightened.</i>
+    Charlie: Get away from me right now.
+    <<end_text>>
+<<else>>
+She's pacing around, trying to keep composure.
+<<end_text>>
+<<endonce>>
+===
+title: Charlie2
+position: 268,-1
+---
+Haha boobies
+===
