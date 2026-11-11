@@ -18,6 +18,13 @@ public class yarnHolder : MonoBehaviour
     public int counter;
     public int actCounter = 1;
 
+    actSwap actor;
+
+    public void Start()
+    {
+        actor = GameObject.Find("Game Manager").GetComponent<actSwap>();
+    }
+
     [YarnCommand("end_text")]
     public static void Interact()
     {
@@ -52,10 +59,16 @@ public class yarnHolder : MonoBehaviour
         countJ = 20;
         countC = 20;
         countS = 20;
+        actor.StartAct2();
     }
 
     public void Update()
     {
+        if (Input.GetKey(KeyCode.P))
+        {
+            Act2();
+        }
+
         if (collideName == "Julia")
             counter = countJ;
         else if (collideName == "Charlie")

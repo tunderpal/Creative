@@ -7,6 +7,7 @@ public class fade : MonoBehaviour
 {
     public Image image;
     private string sceneName;
+    public bool forceFade = true;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void FadeAndLoad(string sceneName, float duration)
@@ -38,6 +39,7 @@ public class fade : MonoBehaviour
             c.a = 1f - (t / 1f);
             image.color = c;
             yield return null;
+            forceFade = false;
         }
     }
 
@@ -54,6 +56,11 @@ public class fade : MonoBehaviour
         if (Input.GetKey(KeyCode.E) && sceneName == "opening")
         {
             FadeAndLoad("House", 1);
+        }
+
+        if (forceFade)
+        {
+            StartCoroutine(FadeOut());
         }
     }
 }
