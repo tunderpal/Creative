@@ -1,4 +1,4 @@
-﻿title: Charlie1
+﻿title: Charlie10
 ---
 <<once>>
 Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's still alive would he, does he hate us?? He has to right I mean we-
@@ -22,13 +22,17 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     Charlie: <i>She looks at you, not panicing anymore but more frightened.</i>
     Charlie: Get away from me right now.
     <<end_text>>
+<<finishC>>
 <<else>>
 She's pacing around, trying to keep composure.
 <<end_text>>
 <<endonce>>
 ===
-title: Charlie2
-position: 268,-1
+title: Charlie20
 ---
-Haha boobies
+
+===
+title: Charlie30
+---
+
 ===

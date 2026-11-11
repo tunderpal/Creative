@@ -1,5 +1,18 @@
-﻿title: Sam1
+﻿title: Sam10
 ---
+<<once>>
 Sam: <i>He stands there, mumbling something.</i>
 <<end_text>>
+<<else>>
+Sam: <i>He's pacing around the hall, grumbling angrily.<i>
+<<end_text>>
+<<endonce>>
+===
+title: Sam20
+---
+
+===
+title: Sam30
+---
+
 ===
