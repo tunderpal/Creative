@@ -19,6 +19,13 @@ public class interactable : MonoBehaviour
     private void OnTriggerExit2D(Collider2D collision)
     {
         showcase.SetActive(false);
+    }
 
+    public void Update()
+    {
+        if (yarnHolder.locked)
+        {
+            showcase.SetActive(false);
+        }
     }
 }
