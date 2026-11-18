@@ -6,7 +6,7 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     Charlie: But then... He's still there at least isn't he... What if someones finds him and he tells them, they'll
     Cherry: No listen. Listen he, he said it was okay himself, diddn't he? He told us he dosen't hate us.
     Charlie: <i>She sniffles a little.</i>
-    Charlie: I guess... I'm just... I'm so scared... Sam seemed so, proud of himself over this it just...
+    Charlie: I guess... I'm just... I'm so scared... Sam seemed so, proud of herself over this it just...
     You wonder if it'd help to hug her, do you?
     -> Yes
         You give her a small hug, it seemed to calm her down a little.
@@ -29,12 +29,10 @@ She's pacing around, trying to keep composure.
 <<endonce>>
 ===
 title: Charlie20
-position: 214,0
 ---
 
 ===
 title: Charlie30
-position: 423,0
 ---
 
 ===

@@ -1,18 +1,60 @@
 ﻿title: Sam10
+position: -72,-204
 ---
 <<once>>
-Sam: <i>He stands there, mumbling something.</i>
+<i>They stand there, mumbling things to themself while pacing.</i>
 <<end_text>>
 <<else>>
-Sam: <i>He's pacing around the hall, grumbling angrily.<i>
+=> Sam: It's... It's over I cant, change that I-
+=> Sam: ...
+=> Sam: He <i>deserved</i> it, no I did the right thing.
+=> Sam: <i>They look at you for a moment, then glance away again.</i>
 <<end_text>>
 <<endonce>>
 ===
 title: Sam20
+position: 62,70
 ---
-Sam comes storming down the stairs, staring deadpan at the group.
+<i>Sam storms downstairs, staring deadpan at the rest of the group.</i>
+Julia: Oh look who finally came downstairs, we could hear you stomping all over.
+<<cam_target mainCam Sam>>
+Sam: Oh was I loud?
+Sam: I couldn't even hear myself over all of Charlie's whining.
+<<cam_target mainCam Player>>
+Charlie: Sorry?! Am i not allowed to panic over how we just KILLED someone??
+Julia: Not us come on, it was all this fuck here.
+<<cam_target mainCam Sam>>
+Sam: Oh ALL me? And who's idea was it to go out for a ride again? 
+Sam: Wasn't for you maybe he's still be lying on the couch half drunk.
+<<cam_target mainCam Player>>
+Julia: You come down here just to shit talk us or something? 
+Charlie: Come on we dont need to keep shouting can we just-
+Julia: Not now chalie we're talking.
+<<cam_target mainCam Charlie>>
+<i>The talking erupts into both sides yelling. You'll need to say something eventually.</i>
+-> Can we just shut up for a second? Sam's just riling us up for something SHE did.
+    Cherry: YOU were the first one to suggest 'shutting him up', YOU asked me to go yank a branch off.
+    Cherry: This is your fault for now, own up.
+    Sam: Oh is it all mine? Despite everyone being there together and seemingly okay?
+    Sam: Aswell as YOU being the person to give me that branch?
+    Cherry: The branch I got after you were screaming and ordering me to do when I was too hazed to say no, yeah sure.
+    Cherry: Oh my god just, for once. Fuck off, let us be for now, go sort out your own problems okay?
+    <i>Sam stared blankly at the group, darting between everyone as if to say something, until she gives up and storms back upstairs.</i>
+    <<cam_target mainCam Player>>
+    <<act_2_jul gameManager>>
+    <<end_text>>
+-> Okay look, at some point we all need to take responsibility for what we did-
+    Julia: 'Scuse me, this was your and Sam's doing, you actually partook in this for once.
+    Julia: All we were doing, was trying to comfort eachother for the moment.
+    Cherry: No I meant it as we were all-
+    Julia: No, shut up if you're gonna play pally with your murder friend here you're doing it <i>away</i> from us okay?
+    Julia: Actually thought you'd learn to take a side for once...
+    <<cam_target mainCam Player>>
+    <<act_2_sam gameManager>>
+    <<end_text>>
 ===
 title: Sam30
+position: -11,298
 ---
 
 ===

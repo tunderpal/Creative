@@ -7,6 +7,7 @@ TagManager:
   - Marker
   - Door
   - Char
+  - Item
   layers:
   - Default
   - TransparentFX

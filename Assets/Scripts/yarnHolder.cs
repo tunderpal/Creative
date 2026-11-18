@@ -22,7 +22,7 @@ public class yarnHolder : MonoBehaviour
 
     public void Start()
     {
-        actor = GameObject.Find("Game Manager").GetComponent<actSwap>();
+        actor = GameObject.Find("gameManager").GetComponent<actSwap>();
     }
 
     [YarnCommand("end_text")]
@@ -49,6 +49,12 @@ public class yarnHolder : MonoBehaviour
         actS = true;
     }
 
+    [YarnCommand("force_lock")]
+    public void forceLock()
+    {
+        locked = true;
+    }
+
     public void Act2()
     {
         actCounter = 2;
@@ -60,6 +66,11 @@ public class yarnHolder : MonoBehaviour
         countC = 20;
         countS = 20;
         actor.StartAct2();
+    }
+
+    public void Act3()
+    {
+
     }
 
     public void Update()
@@ -89,6 +100,12 @@ public class yarnHolder : MonoBehaviour
             Debug.Log("Act 2");
             Act2();
         }
+
+        if (actJ && actC && actCounter == 1)
+        {
+            Debug.Log("Act 3");
+            Act3();
+        }
     }
 
     void OnTriggerStay2D(Collider2D col)
@@ -103,7 +120,6 @@ public class yarnHolder : MonoBehaviour
         {
             canLock = true;
         }
-        
     }
 
     private void OnTriggerExit2D(Collider2D collision)

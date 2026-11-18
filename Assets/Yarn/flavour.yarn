@@ -1,0 +1,13 @@
+﻿title: FL1
+---
+It's a fridge. Open it?
+-> Yes
+    Nothing good inside, not like you're hungry anyways.
+-> No
+    You arent hungry enough to eat anyways.
+<<end_text>>
+===
+title: FL2
+---
+Decently sturdy bed. Not very comfy though.
+===
