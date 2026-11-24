@@ -38,7 +38,7 @@ public class actSwap : MonoBehaviour
         S.transform.localScale = new Vector3(-4, 4, 0);
         player.transform.localScale = new Vector3(4, 4, 0);
         C.transform.localScale = new Vector3(-4, 4, 0);
-        dialogue.StartDialogue("Sam20");
+        dialogue.StartDialogue("Sam11");
     }
 
     [YarnCommand("act_2_jul")]

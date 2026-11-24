@@ -5,14 +5,14 @@ position: -72,-204
 <i>They stand there, mumbling things to themself while pacing.</i>
 <<end_text>>
 <<else>>
-=> Sam: It's... It's over I cant, change that I-
+=> Sam: Its over, okay. He deserved it.
 => Sam: ...
-=> Sam: He <i>deserved</i> it, no I did the right thing.
+=> Sam: Is Charlie going to shut up ever...
 => Sam: <i>They look at you for a moment, then glance away again.</i>
 <<end_text>>
 <<endonce>>
 ===
-title: Sam20
+title: Sam11
 position: 62,70
 ---
 <i>Sam storms downstairs, staring deadpan at the rest of the group.</i>
@@ -53,8 +53,22 @@ Julia: Not now chalie we're talking.
     <<act_2_sam gameManager>>
     <<end_text>>
 ===
-title: Sam30
+title: Sam20
 position: -11,298
 ---
+You approach Sam, trying to fight the words being lost in your throat.
+-> So, I'm...
+    Sam: Wanting to be best friends again? Partners in crime for killing Weasel?
+    Sam: I just wanted to move on the moment we got home and get some rest but i couldn't THINK with all the crying I was hearing downstairs.
+    Cherry: You're, happy he's gone?
+    Sam: Well <i>obviously</i>, dude was such a freak around everyone it just, irks me to my core.
+    Cherry: So you wanted to kill him instead of talking?! What kind of idiot would-
+    Sam: Fucking course I diddn't, I just took the chance that was given to me at the moment.
+    <<wait 1>>
+    Sam: I could tell he liked Julia, diddn't want to ruin the chance he's make at least someone happier.
+    Cherry: You still did by caving his skull in, you even ask what Julia thought or if they were talking?
+    Their expression slightly changes, almost more remorseful. Almost.
+-> (Back off for now)
+    <<end_text>>
 
 ===
