@@ -30,9 +30,27 @@ She's pacing around, trying to keep composure.
 ===
 title: Charlie20
 ---
-
-===
-title: Charlie30
----
-
+<<once>>
+They're sitting on the bunker by the fridge drinking an Irn Bru.
+Charlie: Do you uhm... Want one?
+Cherry: No im, okay. Not super thirsty...
+Charlie: I mean you were shouting quite a bit so-
+Cherry: No seriously its okay, how are you feeling?
+Charlie: You know how I am with everyone here arguing I just needed to get some space for a second...
+Charlie: By the way do you know if uhm, Julie is doing okay?
+-> Yeah, she's okay.
+    Charlie: Okay, okay thats good. Thank you.
+    <<end_text>>
+-> I'd give her a little space for now.
+    She grips her can a little tighter.
+    Charlie: Oh I, I se eokay uhm, I will...
+    <<end_text>>
+-> Dont't bother with her.
+    Charlie: What is, is she hurt?? I should-
+    Cherry: No no its okay, its fine just let her be for now it dosent matter much.
+    Charlie: I- I dont... Sure...?
+    <<end_text>>
+<<else>>
+She's still drinking her Irn Bru. Cheese Cake flavour, ew...
+<<endonce>>
 ===

@@ -70,7 +70,15 @@ public class yarnHolder : MonoBehaviour
 
     public void Act3()
     {
+        actCounter = 3;
+        actJ = false;
+        actC = false;
+        actS = false;
 
+        countJ = 30;
+        countC = 30;
+        countS = 30;
+        actor.StartAct3();
     }
 
     public void Update()
@@ -101,7 +109,7 @@ public class yarnHolder : MonoBehaviour
             Act2();
         }
 
-        if (actJ && actC && actCounter == 1)
+        if (actS || actJ && actCounter == 2)
         {
             Debug.Log("Act 3");
             Act3();

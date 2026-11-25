@@ -51,9 +51,9 @@ public class actSwap : MonoBehaviour
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-11f, 5.2f, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
-        C.transform.position = new Vector3(-12.5f, 5.1f, 0.0f);
-        C.transform.localScale = new Vector3(-4, 4, 0);
-        J.transform.position = new Vector3(-15.5f, 5.1f, 0.0f);
+        C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(4, 4, 0);
+        J.transform.position = new Vector3(-3f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(-4, 4, 0);
     }
 
@@ -67,9 +67,9 @@ public class actSwap : MonoBehaviour
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-20.5f, 10.2f, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
-        C.transform.position = new Vector3(-12.5f, 5.1f, 0.0f);
+        C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(-4, 4, 0);
-        J.transform.position = new Vector3(-15.5f, 5.1f, 0.0f);
+        J.transform.position = new Vector3(3f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(-4, 4, 0);
     }
 

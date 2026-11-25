@@ -27,19 +27,68 @@ Julia: You went and fished these out for me? I mean, I guess I appreciate it... 
 title: Julia20
 position: 16,184
 ---
+<<once>>
 Cherry: So are we just leaving Sam to do their own thing or?
 Julia: Unless you can give me a reason why we should even care about her, sure.
 Julia: I'm surprised you even stuck it to her, actually.
 Julia: Normally you're much more 'no we're all at fault here' than this, you got a twin or something?
 Cherry: Good to know you think I cant change at all, but still im kinda worried about them.
 Julia: If you're so worried go grovel to her then, not my problem.
--> Do you even care about them at all?
-	Cherry: All you've done all night is complain about them so like,
-	Cherry: Just be honest for once, whats your issue??
+-> Do you even care about Sam at all?
+	Cherry: Even after going through all of this with them, I mean-
+	Cherry: All you've done all night is complain about them so just, be honest for once with me. Whats the issue.
 	<<wait 1>>
 	Julia: My "issue"?
 	Julia: Why the fuck would you care about any of that, you're not my dad or anything.
-	Cherry: Im still allowed to care about you hello?? 
-	Cherry: I dont care how many masks you put up 
--> b
+	Cherry: Maybe I care because of the I dont know, major traumatic event we all went through??
+	Cherry: Im worried for everyone here at least a little like, did you not care for Weasel at all?
+	<i>Her face scrunches a little.</i>
+	Julia: Weasel? Hah no of course not why would I-
+	Julia: C'mon he was such a weirdo right he was, he was...
+	<i>She takes a long draw of a cigarette, and sighs.</i>
+	Julia: We, were close a little bit.
+	Julia: He was pushing hints now and then, sure he was a litle pushy but, there was some charm to it...
+	Julia: And y'know I thought, maybe next week I'll ask him out, see what happens and, now...
+	<<wait 1>>
+	Julia: ... Now i'll never be able to tell him. Cause of that stupid crash.
+	Cherry: ... Jul im sorry I diddnt know it hit you that hard...
+	Julia: Yeah well, there you go. Fucker ran over my partner, and I'll never forgive him.
+	Cherry: Same...
+	<<end_text>>
+	<<finishJ>>
+-> Do you want sam gone or something?
+	Cherry: All you've done after earlier is just, scream at them while-
+	Julia: Oh so its my issue I have emotions is it? Am I supposed to just not blame anyone for what happened?
+	Julia: Just, sit here and let my brain fester about watching someone kill my partner and scream at all of us and-
+	Cherry: Wait hold on a sec, your partner?
+	Cherry: Diddn't know you were dating anyone I thought you were single?
+	<i>She staggers a little, before letting out a strained groan</i>
+	Julia: Fucking, Weasel. Me and him were gonna start dating at a point and now that, now that he's gone. Now that Sam decided to kill him..
+	Julia: I cant... I'll never know how that would've went...
+	<i>She slumps down along the wall, hand sover her face</i>
+	Julia: I dont want sam gone but... But I cant fucking forgive him for Weasel...
+	Julia: I could tell he loved me... In a fucked up way I loved him too... I was gonna tell him next week once I'd sobered up but... Fuck...
+	Julia: <i>Sigh.</i> Just. Im sorry my brain is fractured right now I cant think right just-
+	Standing over her, you need to make a choice.
+	-> Comfort her.
+		You slump down beside her, not saying anything as you reach out to hold her shoulder.
+		She sighs, leaning in closer as you both sit there for a while.
+		<<wait 1>>
+		After a while, she sighs, and stand supright.
+		Julia: Alright, thats enough of that. Dont wanna get too soppy infront of Charlie.
+		Cherry: Yeah yeah, wonder what they're up to anways..
+		<<end_text>>
+		<<finishJ>>
+	-> Berate her.
+		Cherry: I'm sorry, Weasel??
+		Cherry: You actually liked that guy??
+		Julia: I'm-
+		Cherry: The dude was a total weirdo to all of us and kept pushing things way too far I dont-
+		Cherry: What did you even have seen in him, come on you're better than that surely.
+		She struggles for words, eventually just staying slumped and unresponsive to you.
+		<<end_text>>
+		<<finishJ>>
+<<else>>
+Best to let her be for now.
+<<endonce>>
 ===

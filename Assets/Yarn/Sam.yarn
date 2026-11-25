@@ -32,7 +32,7 @@ Charlie: Come on we dont need to keep shouting can we just-
 Julia: Not now chalie we're talking.
 <<cam_target mainCam Charlie>>
 <i>The talking erupts into both sides yelling. You'll need to say something eventually.</i>
--> Can we just shut up for a second? Sam's just riling us up for something SHE did.
+-> Can we just shut up for a second? Sam's just riling us up for something THEY did.
     Cherry: YOU were the first one to suggest 'shutting him up', YOU asked me to go yank a branch off.
     Cherry: This is your fault for now, own up.
     Sam: Oh is it all mine? Despite everyone being there together and seemingly okay?
@@ -70,7 +70,7 @@ You approach Sam, trying to fight the words being lost in your throat.
     Their expression slightly changes, almost more remorseful. Almost.
     Sam: The girl that hates everyone around her?
     Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
-
+    <<finishS>>
 -> (Back off for now)
     <<end_text>>
 ===

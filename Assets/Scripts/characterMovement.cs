@@ -1,5 +1,6 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using Yarn.Unity.Editor;
 
 public class characterMovement : MonoBehaviour
 {
@@ -8,6 +9,7 @@ public class characterMovement : MonoBehaviour
 
     public bool isRight;
     public float horizontal;
+    yarnHolder locking;
 
     [Header("Rigidbodys")]
     private Rigidbody2D rb;
@@ -16,19 +18,27 @@ public class characterMovement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+        locking = GameObject.Find("Player").GetComponent<yarnHolder>();
+
     }
 
     // Update is called once per frame
     void Update()
     {
-        horizontal = Input.GetAxisRaw("Horizontal");
-        Flip();
+        if (!yarnHolder.locked)
+        {
+            horizontal = Input.GetAxisRaw("Horizontal");
+            Flip();
+        }
     }
 
     public void FixedUpdate()
     {
-        float moveInput = Input.GetAxis("Horizontal");
-        rb.linearVelocity = new Vector2(moveInput * speed, rb.linearVelocity.y);
+        if (!yarnHolder.locked)
+        {
+            float moveInput = Input.GetAxis("Horizontal");
+            rb.linearVelocity = new Vector2(moveInput * speed, rb.linearVelocity.y);
+        }
     }
 
     private void Flip()
