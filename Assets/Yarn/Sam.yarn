@@ -21,8 +21,8 @@ Julia: Oh look who finally came downstairs, we could hear you stomping all over.
 Sam: Oh was I loud?
 Sam: I couldn't even hear myself over all of Charlie's whining.
 <<cam_target mainCam Player>>
-Charlie: Sorry?! Am i not allowed to panic over how we just KILLED someone??
-Julia: Not us come on, it was all this fuck here.
+Charlie: Sorry?! Am I not allowed to panic over how we just KILLED someone??
+Julia: Us? Girl no it was all her doing come on.
 <<cam_target mainCam Sam>>
 Sam: Oh ALL me? And who's idea was it to go out for a ride again? 
 Sam: Wasn't for you maybe he's still be lying on the couch half drunk.
@@ -68,7 +68,9 @@ You approach Sam, trying to fight the words being lost in your throat.
     Sam: I could tell he liked Julia, diddn't want to ruin the chance he's make at least someone happier.
     Cherry: You still did by caving his skull in, you even ask what Julia thought or if they were talking?
     Their expression slightly changes, almost more remorseful. Almost.
+    Sam: The girl that hates everyone around her?
+    Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
+
 -> (Back off for now)
     <<end_text>>
-
 ===

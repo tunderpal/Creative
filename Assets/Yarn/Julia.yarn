@@ -25,6 +25,21 @@ Julia: You went and fished these out for me? I mean, I guess I appreciate it... 
 <<end_text>>
 ===
 title: Julia20
+position: 16,184
 ---
-
+Cherry: So are we just leaving Sam to do their own thing or?
+Julia: Unless you can give me a reason why we should even care about her, sure.
+Julia: I'm surprised you even stuck it to her, actually.
+Julia: Normally you're much more 'no we're all at fault here' than this, you got a twin or something?
+Cherry: Good to know you think I cant change at all, but still im kinda worried about them.
+Julia: If you're so worried go grovel to her then, not my problem.
+-> Do you even care about them at all?
+	Cherry: All you've done all night is complain about them so like,
+	Cherry: Just be honest for once, whats your issue??
+	<<wait 1>>
+	Julia: My "issue"?
+	Julia: Why the fuck would you care about any of that, you're not my dad or anything.
+	Cherry: Im still allowed to care about you hello?? 
+	Cherry: I dont care how many masks you put up 
+-> b
 ===
