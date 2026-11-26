@@ -8,7 +8,7 @@ public class enviroment : MonoBehaviour
 
     public void OnTriggerStay2D(Collider2D collision)
     {
-        if (collision.gameObject.name == "Player" && Input.GetKey(KeyCode.E))
+        if (collision.gameObject.name == "Cherry" && Input.GetKey(KeyCode.E))
         {
             yarnHolder.locked = true;
             dialogue.StartDialogue(title);

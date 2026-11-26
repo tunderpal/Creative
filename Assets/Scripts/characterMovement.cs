@@ -18,7 +18,7 @@ public class characterMovement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        locking = GameObject.Find("Player").GetComponent<yarnHolder>();
+        locking = GameObject.Find("Cherry").GetComponent<yarnHolder>();
 
     }
 

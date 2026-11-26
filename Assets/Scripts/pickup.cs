@@ -17,7 +17,7 @@ public class pickup : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        count = GameObject.Find("Player").GetComponent<yarnHolder>();
+        count = GameObject.Find("Cherry").GetComponent<yarnHolder>();
         showcase.SetActive(false);
     }
 

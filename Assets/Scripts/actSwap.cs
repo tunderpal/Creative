@@ -18,13 +18,13 @@ public class actSwap : MonoBehaviour
 
     public void Start()
     {
-        player = GameObject.Find("Player");
+        player = GameObject.Find("Cherry");
         J = GameObject.Find("Julia");
         C = GameObject.Find("Charlie");
         S = GameObject.Find("Sam");
 
         fadeCall = GameObject.Find("fg").GetComponent<fade>();
-        yarn = GameObject.Find("Player").GetComponent<yarnHolder>();
+        yarn = GameObject.Find("Cherry").GetComponent<yarnHolder>();
         door1Check = GameObject.Find("Door1").GetComponent<door>();
         door2Check = GameObject.Find("Door2").GetComponent<door>();
     }
@@ -34,9 +34,9 @@ public class actSwap : MonoBehaviour
         yarnHolder.locked = true;
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-6.7f, 5.18f, 0);
+        player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(-11.0f, 5.1f, 0.0f);
         S.transform.localScale = new Vector3(-4, 4, 0);
-        player.transform.localScale = new Vector3(4, 4, 0);
         C.transform.localScale = new Vector3(-4, 4, 0);
         dialogue.StartDialogue("Sam11");
     }
@@ -73,8 +73,99 @@ public class actSwap : MonoBehaviour
         J.transform.localScale = new Vector3(-4, 4, 0);
     }
 
-    public void StartAct3()
+    public void Act3J1()
     {
+        // julia good act
+        Debug.Log("Werp");
+        yarnHolder.locked = true;
 
+        fadeCall.forceFade = true;
+        player.transform.position = new Vector3(0f, 5.1f, 0);
+        player.transform.localScale = new Vector3(4, 4, 0);
+        C.transform.position = new Vector3(-3f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(4, 4, 0);
+        J.transform.position = new Vector3(-1.5f, 5.1f, 0.0f);
+        J.transform.localScale = new Vector3(4, 4, 0);
+        dialogue.StartDialogue("Julia30");
+    }
+
+    [YarnCommand("mid_act")]
+    public void ending1()
+    {
+        fadeCall.forceFade = true;
+        S.transform.position = new Vector3(-21f, 5.1f, 0.0f);
+        S.transform.localScale = new Vector3(-4, 4, 0);
+        C.transform.position = new Vector3(-1.5f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(-4, 4, 0);
+        J.transform.position = new Vector3(-3f, 5.1f, 0.0f);
+    }
+
+    public void Act3J2()
+    {
+        // julia bad act
+        Debug.Log("Herp");
+        yarnHolder.locked = true;
+
+        fadeCall.forceFade = true;
+        player.transform.position = new Vector3(-15.5f, 5.1f, 0);
+        player.transform.localScale = new Vector3(4, 4, 0);
+        C.transform.position = new Vector3(-18f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(4, 4, 0);
+        dialogue.StartDialogue("Julia40");
+    }
+
+    [YarnCommand("mid_act_2")]
+    public void ending2()
+    {
+        fadeCall.forceFade = true;
+        S.transform.position = new Vector3(-21f, 5.1f, 0.0f);
+        S.transform.localScale = new Vector3(-4, 4, 0);
+        C.transform.localScale = new Vector3(-4, 4, 0);
+    }
+
+    public void Act3S1()
+    {
+        // sam good act
+        Debug.Log("Merp");
+        yarnHolder.locked = true;
+
+        fadeCall.forceFade = true;
+        player.transform.position = new Vector3(-15f, 5.1f, 0);
+        player.transform.localScale = new Vector3(-4, 4, 0);
+        S.transform.position = new Vector3(-13f, 5.1f, 0.0f);
+        S.transform.localScale = new Vector3(-4, 4, 0);
+        C.transform.position = new Vector3(-8f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(4, 4, 0);
+        J.transform.position = new Vector3(-6f, 5.1f, 0.0f);
+        J.transform.localScale = new Vector3(4, 4, 0);
+        dialogue.StartDialogue("Sam30");
+    }
+
+    public void Act3S2()
+    {
+        // sam bad act
+        Debug.Log("Gerp");
+        yarnHolder.locked = true;
+
+        fadeCall.forceFade = true;
+        player.transform.position = new Vector3(-2f, 5.1f, 0);
+        player.transform.localScale = new Vector3(-4, 4, 0);
+        S.transform.position = new Vector3(100f, 100f, 0.0f);
+        S.transform.localScale = new Vector3(-4, 4, 0);
+        C.transform.position = new Vector3(1f, 5.1f, 0.0f);
+        C.transform.localScale = new Vector3(4, 4, 0);
+        J.transform.position = new Vector3(-3.5f, 5.1f, 0.0f);
+        J.transform.localScale = new Vector3(4, 4, 0);
+        dialogue.StartDialogue("Sam140");
+    }
+
+    [YarnCommand("mid_act_4")]
+    public void ending4()
+    {
+        fadeCall.forceFade = true;
+        S.transform.position = new Vector3(5.2f, 5.1f, 0.0f);
+        S.transform.localScale = new Vector3(4, 4, 0);
+        S.transform.localScale = new Vector3(-4, 4, 0);
+        C.transform.localScale = new Vector3(4, 4, 0);
     }
 }

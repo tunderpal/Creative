@@ -18,10 +18,14 @@ public class yarnHolder : MonoBehaviour
     public int counter;
     public int actCounter = 1;
 
+    private InMemoryVariableStorage variableStorage;
+    public bool didPlayerMessUp = false;
+
     actSwap actor;
 
     public void Start()
     {
+        variableStorage = FindFirstObjectByType<InMemoryVariableStorage>();
         actor = GameObject.Find("gameManager").GetComponent<actSwap>();
     }
 
@@ -32,21 +36,58 @@ public class yarnHolder : MonoBehaviour
         Debug.Log("Scene over");
     }
 
+    [YarnCommand("fuckup")]
+    public void oops()
+    {
+        didPlayerMessUp = true;
+        variableStorage.SetValue("$didFuckUp", didPlayerMessUp);
+    }
+
     [YarnCommand("finishJ")]
     public static void J()
     {
         actJ = true;
     }
 
-    [YarnCommand("finishC")]
-    public static void C()
-    {
-        actC = true;
-    }
     [YarnCommand("finishS")]
     public static void S()
     {
         actS = true;
+    }
+
+    [YarnCommand("finishJ1")]
+    public void J1()
+    {
+        Act3();
+        actor.Act3J1();
+    }
+
+    [YarnCommand("finishS1")]
+    public void S1()
+    {
+        Act3();
+        actor.Act3S1();
+    }
+
+    [YarnCommand("finishJ2")]
+    public void J2()
+    {
+        Act3();
+        actor.Act3J2();
+
+    }
+
+    [YarnCommand("finishS2")]
+    public void S2()
+    {
+        Act3();
+        actor.Act3S2();
+    }
+
+    [YarnCommand("finishC")]
+    public static void C()
+    {
+        actC = true;
     }
 
     [YarnCommand("force_lock")]
@@ -78,16 +119,10 @@ public class yarnHolder : MonoBehaviour
         countJ = 30;
         countC = 30;
         countS = 30;
-        actor.StartAct3();
     }
 
     public void Update()
     {
-        if (Input.GetKey(KeyCode.P))
-        {
-            Act2();
-        }
-
         if (collideName == "Julia")
             counter = countJ;
         else if (collideName == "Charlie")
