@@ -57,20 +57,49 @@ title: Sam20
 position: -11,298
 ---
 You approach Sam, trying to fight the words being lost in your throat.
--> So, I'm...
-    Sam: Wanting to be best friends again? Partners in crime for killing Weasel?
-    Sam: I just wanted to move on the moment we got home and get some rest but i couldn't THINK with all the crying I was hearing downstairs.
-    Cherry: You're, happy he's gone?
-    Sam: Well <i>obviously</i>, dude was such a freak around everyone it just, irks me to my core.
-    Cherry: So you wanted to kill him instead of talking?! What kind of idiot would-
-    Sam: Fucking course I diddn't, I just took the chance that was given to me at the moment.
+Cherry: So, I-
+Sam: Wanted to be best friends again? Partners in crime since obviously it was only our fault??
+Sam: I just wanted to move on the moment we got home and get some rest but I couldn't THINK with all the crying I was hearing downstairs.
+Sam: Just wanted some peace... and a moment of happiness.
+Cherry: You're, happy he's gone?
+Sam: Well <i>obviously</i>, dude was such a freak around everyone it just, irked me to my core.
+Cherry: So you wanted to kill him instead of talking?! What kind of idiot would-
+Sam: Fucking course I diddn't! I just took the chance that was given to me at the moment.
+Cherry: Did you even think about how we'd react to it after you did it?
+<<wait 1>>
+Sam: Well, I knew he liked Julia, but come on he 'liked' everyone who gave him some attention so, probably diddnt mean much right?
+Cherry: I mean, probably but, how can you tell Julia diddn't see anything back hm?
+Their expression slightly changes, almost more remorseful. Almost.
+Sam: The girl that hates everyone around her?
+Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
+-> That works when you're having a spat, but-
+    Cherry: Killing someone?? Infront of all of us?? Any chance of 'we can do it after' is just gone! You cut if off forever!
+    Cherry: Infact I dont even care how weird Weasel was, you arent in their relationsip. You arent either of them. You need to own up properly.
+    Cherry: For once.
+    Sam: ...
+    Cherry: Sam you gotta none of us are telling anyone about this anyways we already swore to that.
+    Cherry: Just. Apologise to Julia. Dosen't matter what happens after.
     <<wait 1>>
-    Sam: I could tell he liked Julia, diddn't want to ruin the chance he's make at least someone happier.
-    Cherry: You still did by caving his skull in, you even ask what Julia thought or if they were talking?
-    Their expression slightly changes, almost more remorseful. Almost.
-    Sam: The girl that hates everyone around her?
-    Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
+    Sam: You're going with me, we're both up here cause you make a stink so.
+    Cherry: Yeah yeah, fine. As long as you do it I guess.
     <<finishS>>
--> (Back off for now)
-    <<end_text>>
+-> I, I mean i guess...
+    Sam: Think, right. We did basically do a favour getting her out of that right?
+    Sam: I dont wanna imagine how he would've treated her when we wernt watching, do you?
+    Sam: So, we can see this as me just, 'helping a friend', right?
+    Cherry: I... I dont-
+    Sam: Cherry come <i>on</i>, if you're gonna defend me once earlier then you gotta agree with me here.
+    Sam: It was a good thing that Weasel is gone, wernt it. We agree on that.
+    Sam: Theres just, one smaller issue we need to solve.
+    Cherry: Which is?-
+    Sam: The whole 'swear to secrecy' from earlier, I dont. Trust that at all.
+    Sam: If Julia hates us. She's gonna narc on us.
+    Sam: We need to get rid of her, Cherry. Both of us.
+    Your gut churns at the thought of seeing something like that, again.
+    Cherry: S- Sam I dont, know if I can-
+    Cherry: I...
+    Sam: Look, you dont need to do shit. All I want is for you to distract Julia for me, got it?
+    Sam: I'll.. It's my pleasure, to do it again. For your sake.
+    <<finishS>>
+<<end_text>>
 ===
