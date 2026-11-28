@@ -1,13 +1,14 @@
 using System.Threading;
 using UnityEditorInternal;
 using UnityEngine;
+using UnityEngine.UIElements;
 using Yarn.Unity;
 
 public class yarnHolder : MonoBehaviour
 {
     public DialogueRunner dialogue;
     private string collideName;
-    public static bool locked;
+    public static bool locked = true;
     public static bool canLock;
     public int countJ = 10;
     public static bool actJ = false;

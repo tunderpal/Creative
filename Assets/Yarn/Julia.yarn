@@ -5,7 +5,8 @@ Julia: <i>She's frantically running her pockets, trying to find something</i>
 -> Are you, looking for something?
 	Julia: Trying to be smart are you? Cant find my cigs anywhere and charlie's whining isnt making it easy to concentrate on finding em.
 	Cherry: Right, good luck then?
-	Julia: Fuck off.
+	Julia: Get lost.
+	(Maybe finding those would help out)
 	<<can_pick newport newport>>
 	<<end_text>>
 -> So... How are you holding up?
@@ -17,6 +18,9 @@ Julia: <i>She's digging deeper into her bag, still looking.</i>
 <<end_text>>
 <<endonce>>
 ===
+
+
+
 title: Julia11
 ---
 Julia: <i>You show her the half empty pack of cigarettes, which she swipes before you can finish giving her them.</i>
@@ -34,7 +38,7 @@ Julia: I'm surprised you even stuck it to her, actually.
 Julia: Normally you're much more 'no we're all at fault here' than this, you got a twin or something?
 Cherry: Good to know you think I cant change at all, but still im kinda worried about them.
 Julia: If you're so worried go grovel to her then, not my problem.
-Julia: Fuck you're so good at sitting on the fence for everything...
+Julia: Always were president of the fence sitting club.
 Cherry: Right hang on, do w ejust not care for Sam at all now? Not even a slight bit?
 Cherry: All you've done after earlier is just, scream at them while-
 Julia: Oh so its my issue I have emotions is it? Am I supposed to just not blame anyone for what happened?
@@ -42,11 +46,11 @@ Julia: Just, sit here and let my brain fester about watching someone kill my par
 Cherry: Wait hold on a sec, your partner?
 Cherry: Diddn't know you were dating anyone I thought you were single?
 <i>She staggers a little, before letting out a strained groan</i>
-Julia: Fucking, Weasel. Me and him were gonna start dating at a point and now that, now that he's gone. Now that Sam decided to kill him..
+Julia: It's just. Weasel. Me and him were gonna start dating at a point and now that, now that he's gone. Now that Sam decided to kill him..
 Julia: I cant... I'll never know how that would've went...
 <i>She slumps down along the wall, hand sover her face</i>
-Julia: I dont want sam gone but... But I cant fucking forgive him for Weasel...
-Julia: I could tell he loved me... In a fucked up way I loved him too... I was gonna tell him next week once I'd sobered up but... Fuck...
+Julia: I dont want sam gone but... But im never going to forgive him for Weasel...
+Julia: I could tell he loved me... In a fucked up way I loved him too... I was gonna tell him next week once I'd sobered up but... Well now...
 Julia: <i>Sigh.</i> Just. Im sorry my brain is fractured right now I cant think right just-
 Standing over her, you need to make a choice.
 -> Comfort her.
@@ -74,6 +78,9 @@ Standing over her, you need to make a choice.
 Best to let her be for now.
 <<endonce>>
 ===
+
+
+
 title: Julia30
 ---
 The three of you stand at the front of the door, talking amongst yourselves.
@@ -84,22 +91,22 @@ Charlie: I still don't want to just leave them alone though, im worried they'll 
 Julia: C'mon its Sam, she'll manage to hold herself wont she? Besides im too tired to even worry anymore i need some sleep badly.
 Julia: How long till the uber gets here?
 <<cam_target mainCam Cherry>>
-Cherry: Uhh, we have like 10 minutes or so, Sam never gave me the wi-fi password so my signals kind ahsit.
+Cherry: Uhh, we have like 10 minutes or so, Sam never gave me the wi-fi password so my signals kinda ass.
 <<cam_target mainCam Charlie>>
-Julia: It was behind the tv you could've gotten it literally at any point but-
+Julia: It was behind the tv you could've gotten it literally at any point.
 <<wait 1>>
 Julia: Scrap that, I hear Sam coming downstairs.
-Charlie: Fuck fuck they're gonna be mad I know it arent they they'll-
+Charlie: No no no they're gonna be mad I know it arent they they'll-
 Julia: Hey, calm down a sec let me do the talking okay?
 <<mid_act gameManager>>
 <<cam_target mainCam Sam>>
 As Sam comes downstairs, they notice all of you huddled at the door.
 Sam: Are we going somewhere? Seems a little early to me dosent it?
-Julia: It's fucking 9pm Sam, some on.
+Julia: It's goddam 9pm Sam, come on.
 Sam: So am I just, supposed to accept everyone chewing me out and then suddenly buggering off? Hm?
 Sam: Let you all leave and probably call the pigs on me for everything tonight?
 <<cam_target mainCam Julia>>
-Julia: Okay first off, I was gonna open in good faith for once tonight, so fuck you for that.
+Julia: Okay first off, I was gonna open in good faith for once tonight, so screw you for that.
 Julia: Second off, I know fine well if we did that you'd rat us out for being in that car so just this once, you get your lil secret okay?
 Julia: Im tired, and very much pissed off at specifically for you for killing <i>my</i> future boyfriend, so whatever-
 Charlie: Wait hold on you never told us that-
@@ -108,7 +115,7 @@ Julia: So whatever you have planned to keep us here or whatever. We're leaving. 
 Julia: We square?
 <<cam_target mainCam Sam>>
 Sam stands there motionless, squinting at Julia.
-Sam: Fucking... You actually liked Weasel? That slimy short ass twat you actually-
+Sam: You... You actually liked Weasel? That slimy short ass twat you actually-
 Julia: And YOU TOOK HIM. SO SUCK IT WE ARE <b>LEAVING.</b>
 <<smash_cut fg>>
 And so you do.
@@ -117,6 +124,9 @@ You sat in the front, giving on and off stares to the driver as he kept asking o
 Eventually, you made it home, got into bed, and immidiately fell asleep. Too much had happened today.
 You did good tonight.
 ===
+
+
+
 title: Julia40
 ---
 Standing inbetween the doorframe to the kitchen, you're busy keeping Vharlie occupied.
@@ -133,24 +143,24 @@ Cherry: Nope! No need I'm doing, fine right now. And im sure the others are too 
 Charlie: Give them, space? Is she okay?? Cherry what did you do you need to move so I can go-
 Just as they're about to budge past, Sam comes downstairs, again.
 <<cam_target mainCam Sam>>
-Sam: Im sorry am I interrupting here? What the fuck are you doing in my kitchen like that?
+Sam: Im sorry am I interrupting here? The hell are you doing in my kitchen standing like that?
 Charlie: Can you get Cherry to move she's being super weird and not letting my past for zero reason??
 Sam just stares blankly at the both of you for a second.
 Sam: Cherry can you fucking move I need to speak to Julia, now.
 <<cam_target mainCam Cherry>>
 Cherry: Whatever you need to say im sure I can tell her myself and-
-Sam: Cherry I swear to fucking god do you want me to punch you out the way?
-Sam: Cause I'll fucking do that if you dont move.
+Sam: Cherry I swear to god do you want me to punch you out the way?
+Sam: Cause I'll do that if you dont move.
 	-> You wouldnt.
 		<<smash_cut fg>>
 		Turns out, they would. And did.
 		Lying on the floor you can hear the two of them stumble over to Julia, one more worried than the other.
 		As you get up you can vaguely hear Charlie from your ears ringing, is she talking about you? She sounds oddly, mad for once.
-		You fucked up tonight.
+		You screwed up tonight.
 	-> Sigh. Okay fine.
 		<<smash_cut fg>>
 		You begrudgingly step aside, letting the two check up on Julia.
 		As time goes on, Charlie sounds more and more angry, mainly at you.
 		Eventually she storms over and punches you themself.
-		You double fucked up tonight.
+		You screwed up tonight.
 ===

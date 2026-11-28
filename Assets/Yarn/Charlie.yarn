@@ -1,4 +1,12 @@
-﻿title: Charlie10
+﻿title: Charlie00
+---
+Everyone's settled in inside now it seems, you'd better check up on them.
+<<end_text>>
+===
+
+
+
+title: Charlie10
 ---
 <<once>>
 Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's still alive would he, does he hate us?? He has to right I mean we-
@@ -28,6 +36,9 @@ She's pacing around, trying to keep composure.
 <<end_text>>
 <<endonce>>
 ===
+
+
+
 title: Charlie20
 ---
 <<once>>
@@ -38,7 +49,7 @@ Charlie: I mean you were shouting quite a bit so-
 Cherry: No seriously its okay, how are you feeling?
 Charlie: You know how I am with everyone here arguing I just needed to get some space for a second...
 Charlie: By the way do you know if uhm, Julie is doing okay?
-Chery: Im sure she's doing okay, but i'll go chekc up on her alright?
+Chery: Im sure she's doing okay, but i'll go check up on her alright?
 Charlie: Okay, thank you.
 <<else>>
 She's still drinking her Irn Bru.

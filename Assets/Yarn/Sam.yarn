@@ -12,6 +12,9 @@ position: -72,-204
 <<end_text>>
 <<endonce>>
 ===
+
+
+
 title: Sam11
 position: 62,70
 ---
@@ -38,7 +41,7 @@ Julia: Not now chalie we're talking.
     Sam: Oh is it all mine? Despite everyone being there together and seemingly okay?
     Sam: Aswell as YOU being the person to give me that branch?
     Cherry: The branch I got after you were screaming and ordering me to do when I was too hazed to say no, yeah sure.
-    Cherry: Oh my god just, for once. Fuck off, let us be for now, go sort out your own problems okay?
+    Cherry: Oh my god just, for once. Get lost, let us be for now, go sort out your own problems okay?
     <i>Sam stared blankly at the group, darting between everyone as if to say something, until she gives up and storms back upstairs.</i>
     <<cam_target mainCam Cherry>>
     <<act_2_jul gameManager>>
@@ -53,6 +56,9 @@ Julia: Not now chalie we're talking.
     <<act_2_sam gameManager>>
     <<end_text>>
 ===
+
+
+
 title: Sam20
 position: -11,298
 ---
@@ -64,7 +70,7 @@ Sam: Just wanted some peace... and a moment of happiness.
 Cherry: You're, happy he's gone?
 Sam: Well <i>obviously</i>, dude was such a freak around everyone it just, irked me to my core.
 Cherry: So you wanted to kill him instead of talking?! What kind of idiot would-
-Sam: Fucking course I diddn't! I just took the chance that was given to me at the moment.
+Sam: Of course I diddn't! I just took the chance that was given to me at the moment.
 Cherry: Did you even think about how we'd react to it after you did it?
 <<wait 1>>
 Sam: Well, I knew he liked Julia, but come on he 'liked' everyone who gave him some attention so, probably diddnt mean much right?
@@ -99,11 +105,14 @@ Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways
     Your gut churns at the thought of seeing something like that, again.
     Cherry: S- Sam I dont, know if I can-
     Cherry: I...
-    Sam: Look, you dont need to do shit. All I want is for you to distract Julia for me, got it?
+    Sam: Look, you dont need to do anything. All I want is for you to distract Julia for me, got it?
     Sam: I'll.. It's my pleasure, to do it again. For your sake.
     <<finishS2 Cherry>>
     <<end_text>>
 ===
+
+
+
 title: Sam30
 ---
 The two of you make it downstairs, at points it feels like you need to push Sam a little, but you make it.
@@ -122,25 +131,28 @@ She looks at the two of you weirdly.
 Julia: A murderer? Yeah its weird.
 <<cam_target mainCam Sam>>
 Sam: No. I'm, sorry for killing your weird boyfriend. There.
-Sam: Yeah sure the idea to go out was my idea, I wanted to show off my new car more and- This is fucking stupid Cherry why did you make me do this.
+Sam: Sure, the idea to go out was my idea, I wanted to show off my new car more and- This is fucking stupid Cherry why did you make me do this.
 Cherry: Because I thought you were gonna be sincere for once? All you've done is be an ass tonight so-
 <<cam_target mainCam Julia>>
-Julia: Hold. What the fuck do you mean my 'boyfriend', you dont know shit between me and Weasel you creep.
-Julia: Whatever pity plan you have here, right. Cut it out okay? I dont need your shit anymore tonight im tired to fuck and just want to go home, so I am.
+Julia: Hold. What do you mean my 'boyfriend', you dont know anything at all between me and Weasel you creep.
+Julia: Whatever pity plan you have here, right. Cut it out okay? I dont need to hear about whatever you have going on anymore tonight im tired and just want to go home. So I am.
 <<cam_target mainCam Sam>>
 <<wait 1>>
 <<cam_target mainCam Julia>>
 <<wait 1>>
 <<cam_target mainCam Sam>>
-Sam: Fucking. Fine. Whatever, get home safe I guess I dont care.
-Cherry: Hey if you guys are getting an uber can i-
+Sam: Just. Fine. Whatever, get home safe I guess I dont care.
+Cherry: Hey if you two are getting an uber can I-
 Julia: Fuck off Cherry.
 <<smash_cut fg>>
 Julia and Charlie left shortly afterwards.
-You felt kinda awkward leaving right after them so you spent the night on Sam's couch.
+You felt pretty awkward leaving right after them, so you spent the night on Sam's couch.
 Neither of you talked afterwards and you left in the morning.
-You diddnt do much tonight, but no one else died at least.
+You diddn't do much tonight, but no one else died at least.
 ===
+
+
+
 title: Sam40
 ---
 Both of you came downstairs, Sam almost needing to drag you at times.
@@ -153,13 +165,13 @@ Julia: Go back upstairs we called an uber anyways it'll be here soon.
 <<cam_target mainCam Cherry>>
 Cherry: How uh, soon are we talking?
 <<cam_target mainCam Julia>>
-Julia: Why the fuck does that matter? You arent hitching us I only booked for two, go be pally with Sam okay?
+Julia: Why does that matter in the slightest? You arent hitching us I only booked for two, go be pally with Sam okay?
 <<cam_target mainCam Cherry>>
 Cherry: No. No I cant Julia you need to get away from the door please okay just-
 <<cam_target mainCam Julia>>
-Julia: Are you trying to fucking keep me here witht hat freak? No we're leaving and nothing you're gonna say, is changing that okay?
+Julia: Are you trying to be a creep here? No we're leaving and nothing you're gonna say is changing that okay?
 <<mid_act_4>>
-You dont need to say anything however, as Sam barges right through the front door.
+You dont need to say anything however. Given Sam barges right through the front door as they finish talking.
 Sam: Julia!
 <<smash_cut fg>>
 In both their hands, Sam is holding an old pickaxe.

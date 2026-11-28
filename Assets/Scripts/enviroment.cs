@@ -10,9 +10,12 @@ public class enviroment : MonoBehaviour
     {
         if (collision.gameObject.name == "Cherry" && Input.GetKey(KeyCode.E))
         {
-            yarnHolder.locked = true;
-            dialogue.StartDialogue(title);
-            Debug.Log("hit");
+            if (!yarnHolder.locked)
+            {
+                yarnHolder.locked = true;
+                dialogue.StartDialogue(title);
+                Debug.Log("hit");
+            }
         }
     }
 }

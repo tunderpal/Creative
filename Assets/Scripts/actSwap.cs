@@ -33,7 +33,7 @@ public class actSwap : MonoBehaviour
     {
         yarnHolder.locked = true;
         fadeCall.forceFade = true;
-        player.transform.position = new Vector3(-6.7f, 5.18f, 0);
+        player.transform.position = new Vector3(-7.2f, 5.18f, 0);
         player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(-11.0f, 5.1f, 0.0f);
         S.transform.localScale = new Vector3(-4, 4, 0);
@@ -50,6 +50,7 @@ public class actSwap : MonoBehaviour
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-11f, 5.2f, 0);
+        player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
         C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(4, 4, 0);
@@ -66,6 +67,7 @@ public class actSwap : MonoBehaviour
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-20.5f, 10.2f, 0);
+        player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
         C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(-4, 4, 0);
@@ -156,7 +158,7 @@ public class actSwap : MonoBehaviour
         C.transform.localScale = new Vector3(4, 4, 0);
         J.transform.position = new Vector3(-3.5f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(4, 4, 0);
-        dialogue.StartDialogue("Sam140");
+        dialogue.StartDialogue("Sam40");
     }
 
     [YarnCommand("mid_act_4")]
