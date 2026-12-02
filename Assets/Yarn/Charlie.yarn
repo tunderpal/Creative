@@ -15,17 +15,17 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     Cherry: No listen. Listen he, he said it was okay himself, diddn't he? He told us he dosen't hate us.
     Charlie: <i>She sniffles a little.</i>
     Charlie: I guess... I'm just... I'm so scared... Sam seemed so, proud of themself over this it just...
-    You consider hugging them to help calm them down, do you?
+    <i>You consider hugging them to help calm them down, do you?
     -> Yes
-        You give her a small hug, it seemed to calm her down a little.
+        <i>You give her a small hug, it seemed to calm her down a little.
         Charlie: <i>Sniff</i> Thanks...
         <<end_text>>
     -> No 
-        You awkwardly look around, waiting for a moment to back off as Julia gives you a judgemental stare.
+        <i>You awkwardly look around, waiting for a moment to back off as Julia gives you a judgemental stare.
         <<end_text>>
     -> Make monkey noises instead.
-        <i>You start making monkey noises infront of Charlie.</i>
-        <i>They just stare at you, confused at first. But they've clearly calmed down.</i>
+        <i>You start making monkey noises infront of Charlie.
+        <i>They just stare at you, confused at first. But they've clearly calmed down.
         Cherry: There, still panicking?
         Charlie: I... I'm not sure?? I feel better I guess but what was that??
         Cherry: Learned it from a friend, helps snap people out of that state.
@@ -40,7 +40,7 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     <<end_text>>
 <<finishC>>
 <<else>>
-They're pacing around, trying to keep composure.
+<i>They're pacing around, trying to keep composure.
 <<end_text>>
 <<endonce>>
 ===
@@ -50,7 +50,7 @@ They're pacing around, trying to keep composure.
 title: Charlie20
 ---
 <<once>>
-They're sitting on the bunker by the fridge drinking an Irn Bru.
+<i>They're sitting on the bunker by the fridge drinking an Irn Bru.
 Charlie: Do you uh... Want one?
 Cherry: No im, okay. Not super thirsty...
 Charlie: I mean you were shouting quite a bit so-

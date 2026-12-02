@@ -2,7 +2,7 @@
 position: -72,-204
 ---
 <<once>>
-<i>They stand there, mumbling things to themself while pacing.</i>
+<i>They stand there, mumbling things to themself while pacing.
 <<end_text>>
 <<else>>
 => Sam: It's over, okay. He deserved it.
@@ -18,7 +18,7 @@ position: -72,-204
 title: Sam11
 position: 62,70
 ---
-<i>Sam storms downstairs, staring deadpan at the rest of the group.</i>
+<i>Sam storms downstairs, staring deadpan at the rest of the group.
 Julia: Oh look who finally came downstairs, we could hear you stomping all over.
 <<cam_target mainCam Sam>>
 Sam: Oh was I loud?
@@ -34,7 +34,7 @@ Julia: Excuse me?? This was all your idea from the start you cunt!
 Charlie: Come on we don't need to keep shouting can we just-
 Julia: Not now Charlie we're talking.
 <<cam_target mainCam Charlie>>
-<i>The talking erupts into both sides yelling. You'll need to say something eventually or it'll end up in a fight likely.</i>
+<i>The talking erupts into both sides yelling. You'll need to say something eventually or it'll end up in a fight likely.
 -> Can we just shut up for a second? Sam's just riling us up for something THEY did.
     Cherry: YOU were the first one to suggest 'shutting him up', YOU asked me to go yank a branch off.
     Cherry: This is your fault for now, own up.
@@ -42,7 +42,7 @@ Julia: Not now Charlie we're talking.
     Sam: Aswell as YOU being the person to give me that branch?
     Cherry: The branch I got after you were screaming and ordering me to do when I was too hazed to say no, yeah sure.
     Cherry: Oh my god just, for once. Get lost, let us be for now, go sort out your own problems okay?
-    <i>Sam stared blankly at the group, darting between everyone as if to say something, until she gives up and storms back upstairs.</i>
+    <i>Sam stared blankly at the group, darting between everyone as if to say something, until she gives up and storms back upstairs.
     <<cam_target mainCam Cherry>>
     <<act_2_jul gameManager>>
     <<end_text>>
@@ -62,7 +62,7 @@ Julia: Not now Charlie we're talking.
 title: Sam20
 position: -11,298
 ---
-You approach Sam, trying to fight the words being lost in your throat.
+<i>You approach Sam, trying to fight the words being lost in your throat.
 Cherry: So, I-
 Sam: Wanted to be best friends again? Partners in crime since obviously it was only our fault??
 Sam: I just wanted to move on the moment we got home and get some rest but I couldn't THINK with all the crying I was hearing downstairs.
@@ -75,7 +75,7 @@ Cherry: Did you even think about how we'd react to it after you did it?
 <<wait 1>>
 Sam: Well, I knew he liked Julia, but come on he 'liked' everyone who gave him some attention so, probably didn't mean much right?
 Cherry: I mean, probably but, how can you tell Julia diddn't see anything back?
-Their expression slightly changes, almost scrunching to immitate being remorseful.
+<i>Their expression slightly changes, almost scrunching to immitate being remorseful.
 Sam: The girl that hates everyone around her?
 Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
 -> That works when you're having a spat, but-
@@ -115,8 +115,8 @@ Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways
 
 title: Sam30
 ---
-The two of you make it downstairs, at points it feels like you need to push Sam a little, but you make it.
-As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
+<i>The two of you make it downstairs, at points it feels like you need to push Sam a little, but you make it.
+<i>As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
 Cherry: So, Sam has something to say, don't you?
 Sam: If you want me to be serious on this you'll shut up okay.
 Cherry: Okay okay, go on.
@@ -127,7 +127,7 @@ Julia: Go back upstairs we called an uber anyways it'll be here soon.
 Sam: Julia, I'm...
 Sam: I, am...
 Sam: I'm...
-She looks at the two of you weirdly.
+<i>She looks at the two of you weirdly.
 Julia: A murderer? Yeah we all saw, good for you.
 <<cam_target mainCam Sam>>
 Sam: No. I'm, sorry for killing your weird boyfriend. There.
@@ -156,9 +156,9 @@ You diddn't do much tonight, but no one else died at least.
 
 title: Sam40
 ---
-Both of you came downstairs, Sam almost needing to drag you at times.
-They left through the kitchen to the garden, locking the door behind them as you went into the living room.
-As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
+<i>Both of you came downstairs, Sam almost needing to drag you at times.
+<i>They left through the kitchen to the garden, locking the door behind them as you went into the living room.
+<i>As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
 Cherry: Uhm, so-
 <<cam_target mainCam Julia>>
 Julia: Whatever you're gonna say we don't care, we're having a talk here.
@@ -172,7 +172,7 @@ Cherry: No. No I cant Julia you need to get away from the door please okay just-
 <<cam_target mainCam Julia>>
 Julia: Are you trying to be a creep here? No we're leaving and nothing you're gonna say is changing that okay?
 <<mid_act_4>>
-You don't need to say anything however, as Sam barges through the door as Julia finishes up.
+<i>You don't need to say anything however, as Sam barges through the door as Julia finishes up.
 Sam: Julia!
 <<smash_cut fg>>
 In both their hands, Sam is holding an old pickaxe.

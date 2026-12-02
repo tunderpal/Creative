@@ -49,14 +49,14 @@ Julia: Oh so its my issue I have emotions is it? Am I supposed to just not blame
 Julia: Just, sit here, and let my brain fester about watching someone kill my future partner and scream at all of us and-
 Cherry: Wait hold on a sec, your partner?
 Cherry: Diddn't know you were dating anyone I thought you were single?
-<i>She staggers a little, before letting out a strained groan</i>
+<i>She staggers a little, before letting out a strained groan
 Julia: It's just. Weasel. Me and him were gonna start dating at a point and now that, now that he's gone. Now that Sam decided to kill him..
 Julia: I cant... I'll never know how that would've went...
-<i>She slumps down along the wall, hand sover her face</i>
+<i>She slumps down along the wall, hands over her face.
 Julia: I don't want Sam gone but... But I'm never going to forgive her for this...
 Julia: I could tell he loved me... In a fucked up way I loved him too... I was gonna tell him next week once I'd sobered up but... Well now...
 Julia: <i>Sigh.</i> Just. God this is so embarrassing...
-Standing over her, you need to make a choice.
+<i>Standing over her, you need to make a choice.
 -> Comfort her.
 	You sit down beside her, not saying anything as you reach out to hold her shoulder.
 	She chuckles, leaning in closer as you both sit there for a while.
@@ -80,7 +80,7 @@ Standing over her, you need to make a choice.
 	<<end_text>>
 	<<finishJ2 Cherry>>
 <<else>>
-She's avoiding nay eye contact.
+<i>She's avoiding nay eye contact.
 <<endonce>>
 ===
 
@@ -88,8 +88,8 @@ She's avoiding nay eye contact.
 
 title: Julia30
 ---
-The three of you stand at the front of the door, talking amongst yourselves.
-It's been a long night. You're all tired. You especially need some sleep and a moment to process everything.
+<i>The three of you stand at the front of the door, talking amongst yourselves.
+<i>It's been a long night. You're all tired. You especially need some sleep and a moment to process everything.
 <<cam_target mainCam Charlie>>
 Charlie: I still don't want to just leave them alone though, I'm worried they'll do something drastic.
 <<cam_target mainCam Julia>>
@@ -105,7 +105,7 @@ Charlie: No no no they're gonna be mad I know it arent they they'll-
 Julia: Hey, calm down a sec let me do the talking okay?
 <<mid_act gameManager>>
 <<cam_target mainCam Sam>>
-As Sam comes downstairs, they notice all of you huddled at the door.
+<i>As Sam comes downstairs, they notice all of you huddled at the door.
 Sam: Are we going somewhere? Seems a little early to me dosen't it?
 Julia: It's 9pm Sam, come on.
 Sam: So am I just, supposed to accept everyone chewing me out and then suddenly buggering off? Hm?
@@ -119,7 +119,7 @@ Julia: Later in the car, Charlie.
 Julia: So whatever you have planned to keep us here or whatever. We're leaving. Im not coming back here either, don't care what anyone else does.
 Julia: We square?
 <<cam_target mainCam Sam>>
-Sam stands there motionless, squinting at Julia.
+<i>Sam stands there motionless, squinting at Julia.
 Sam: You... You actually liked Weasel? That slimy short ass twat you actually-
 Julia: And YOU TOOK HIM. SO SUCK IT WE ARE <b>LEAVING.</b>
 <<smash_cut fg>>
@@ -134,12 +134,12 @@ You did good tonight.
 
 title: Julia40
 ---
-Standing inbetween the doorframe to the kitchen, you're busy keeping Charlie occupied.
+<i>Standing inbetween the doorframe to the kitchen, you're busy keeping Charlie occupied.
 Charlie: I mean I've never tried them before so I just thought you know, might as well?
 Cherry: I guess, just never really liked most of the newer flavours they always taste too, weird.
 Charlie: I'm sure you just had too much original and that'd explain it, but uhh..
 Charlie: Can you budge over a little I'm just a bit worried since Julia's been so quiet im just gonna go... Check on her...
-You awkwardly get more in her way at the sound of that.
+<i>You awkwardly get more in her way at the sound of that.
 Cherry: No im uh, im sure she's fine probably just tired you know, being so late.
 Charlie: I- Cherry you're acting really weird right now.
 Charlie: Actually you have been all night whats, wrong with you right now?
@@ -150,7 +150,7 @@ Just as they're about to budge past, Sam comes downstairs, again.
 <<cam_target mainCam Sam>>
 Sam: Im sorry am I interrupting here? The hell are you doing in my kitchen standing like that?
 Charlie: Can you get Cherry to move she's being super weird and not letting my past for zero reason??
-Sam just stares blankly at the both of you for a second.
+<i>Sam just stares blankly at the both of you for a second.
 Sam: Cherry can you move I need to speak to Julia, now.
 <<cam_target mainCam Cherry>>
 Cherry: Whatever you need to say im sure I can tell her myself and-
