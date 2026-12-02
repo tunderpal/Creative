@@ -5,7 +5,7 @@ position: -72,-204
 <i>They stand there, mumbling things to themself while pacing.</i>
 <<end_text>>
 <<else>>
-=> Sam: Its over, okay. He deserved it.
+=> Sam: It's over, okay. He deserved it.
 => Sam: ...
 => Sam: Is Charlie going to shut up ever...
 => Sam: <i>They look at you for a moment, then glance away again.</i>
@@ -25,14 +25,14 @@ Sam: Oh was I loud?
 Sam: I couldn't even hear myself over all of Charlie's whining.
 <<cam_target mainCam Cherry>>
 Charlie: Sorry?! Am I not allowed to panic over how we just KILLED someone??
-Julia: Us? Girl no it was all her doing come on.
+Julia: Us? Girl no, it was all her doing come on.
 <<cam_target mainCam Sam>>
 Sam: Oh ALL me? And who's idea was it to go out for a ride again? 
 Sam: Wasn't for you maybe he's still be lying on the couch half drunk.
 <<cam_target mainCam Cherry>>
 Julia: Excuse me?? This was all your idea from the start you cunt!
-Charlie: Come on we dont need to keep shouting can we just-
-Julia: Not now chalie we're talking.
+Charlie: Come on we don't need to keep shouting can we just-
+Julia: Not now Charlie we're talking.
 <<cam_target mainCam Charlie>>
 <i>The talking erupts into both sides yelling. You'll need to say something eventually or it'll end up in a fight likely.</i>
 -> Can we just shut up for a second? Sam's just riling us up for something THEY did.
@@ -47,11 +47,11 @@ Julia: Not now chalie we're talking.
     <<act_2_jul gameManager>>
     <<end_text>>
 -> Okay look, at some point we all need to take responsibility for what we did-
-    Julia: 'Scuse me, this was your and Sam's doing, you actually partook in this for once.
+    Julia: 'Scuse me, this was your and Sam's idea, you actually partook in something for once.
     Julia: All we were doing, was trying to comfort eachother for the moment.
     Cherry: No I meant it as we were all-
     Julia: No, shut up if you're gonna play pally with your murder friend here you're doing it <i>away</i> from us okay?
-    Julia: Actually thought you'd learn to take a side for once...
+    Julia: For once I actually thought you'd stand up for something.
     <<cam_target mainCam Cherry>>
     <<act_2_sam gameManager>>
     <<end_text>>
@@ -74,13 +74,13 @@ Sam: Of course I diddn't! I just took the chance that was given to me at the mom
 Cherry: Did you even think about how we'd react to it after you did it?
 <<wait 1>>
 Sam: Well, I knew he liked Julia, but come on he 'liked' everyone who gave him some attention so, probably diddnt mean much right?
-Cherry: I mean, probably but, how can you tell Julia diddn't see anything back hm?
-Their expression slightly changes, almost more remorseful. Almost.
+Cherry: I mean, probably but, how can you tell Julia diddn't see anything back?
+Their expression slightly changes, almost scrunching to immitate being remorseful.
 Sam: The girl that hates everyone around her?
 Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
 -> That works when you're having a spat, but-
     Cherry: Killing someone?? Infront of all of us?? Any chance of 'we can do it after' is just gone! You cut if off forever!
-    Cherry: Infact I dont even care how weird Weasel was, you arent in their relationsip. You arent either of them. You need to own up properly.
+    Cherry: Infact I don't even care how weird Weasel was, you arent in their relationsip. You arent either of them. You need to own up properly.
     Cherry: For once.
     Sam: ...
     Cherry: Sam you gotta none of us are telling anyone about this anyways we already swore to that.
@@ -91,22 +91,22 @@ Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways
     <<finishS1 Cherry>>
     <<end_text>>
 -> I, I mean i guess...
-    Sam: Think, right. We did basically do a favour getting her out of that right?
-    Sam: I dont wanna imagine how he would've treated her when we wernt watching, do you?
-    Sam: So, we can see this as me just, 'helping a friend', right?
-    Cherry: I... I dont-
+    Sam: Think, right. We basically did a favour getting her out of that right?
+    Sam: I don't wanna imagine how he would've treated her when we weren't watching, do you?
+    Sam: So, we can see this as us just, 'helping a friend', right?
+    Cherry: I... I don't-
     Sam: Cherry come <i>on</i>, if you're gonna defend me once earlier then you gotta agree with me here.
-    Sam: It was a good thing that Weasel is gone, wernt it. We agree on that.
-    Sam: Theres just, one smaller issue we need to solve.
+    Sam: It was a good thing that Weasel is gone, weren't it. We agree on that.
+    Sam: Theres just, one issue with all this 'keep it hush' pact we have going on.
     Cherry: Which is?-
-    Sam: The whole 'swear to secrecy' from earlier, I dont. I dont Trust that at all.
+    Sam: The whole idea of making that, I don't. I don't trust it a single bit.
     Sam: If Julia hates us. She's gonna narc on us first chance she gets.
     Sam: We need to get rid of her, Cherry. Both of us.
     Your gut churns at the thought of seeing something like that, again.
-    Cherry: S- Sam I dont, know if I can-
+    Cherry: S- Sam I don't, know if I can-
     Cherry: I...
-    Sam: Look, you dont need to do anything. All I want is for you to distract Julia for me, got it?
-    Sam: I'll.. It's my pleasure, to do it again. For your sake.
+    Sam: Look, you don't need to do anything. All I want is for you to distract Julia for me, got it?
+    Sam: I'll sort it all out myself. Already did it once tonight whats another? Right?
     <<finishS2 Cherry>>
     <<end_text>>
 ===
@@ -117,33 +117,34 @@ title: Sam30
 ---
 The two of you make it downstairs, at points it feels like you need to push Sam a little, but you make it.
 As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
-Cherry: So, Sam has something to say, dont you?
+Cherry: So, Sam has something to say, don't you?
 Sam: If you want me to be serious on this you'll shut up okay.
 Cherry: Okay okay, go on.
 <<cam_target mainCam Julia>>
-Julia: Whatever you're gonna say we dont care, we're having a talk here.
+Julia: Whatever you're gonna say we don't care, we're having a talk here.
 Julia: Go back upstairs we called an uber anyways it'll be here soon.
 <<cam_target mainCam Sam>>
 Sam: Julia, I'm...
 Sam: I, am...
 Sam: I'm...
 She looks at the two of you weirdly.
-Julia: A murderer? Yeah its weird.
+Julia: A murderer? Yeah we all saw, good for you.
 <<cam_target mainCam Sam>>
 Sam: No. I'm, sorry for killing your weird boyfriend. There.
-Sam: Sure, the idea to go out was my idea, I wanted to show off my new car more and- This is fucking stupid Cherry why did you make me do this.
+Sam: Sure, it was my idea to go out, I wanted to show off my new car more and- 
+Sam: This is fucking stupid Cherry why did you make me do this.
 Cherry: Because I thought you were gonna be sincere for once? All you've done is be an ass tonight so-
 <<cam_target mainCam Julia>>
-Julia: Hold. What do you mean my 'boyfriend', you dont know anything at all between me and Weasel you creep.
-Julia: Whatever pity plan you have here, right. Cut it out okay? I dont need to hear about whatever you have going on anymore tonight im tired and just want to go home. So I am.
+Julia: Hold. What do you mean my 'boyfriend', are you trying to say me and Weasel were dating? Ew no you creep.
+Julia: Whatever pity plan you have here, right. Cut it out okay? I don't need to hear about whatever you have going on anymore tonight im tired and just want to go home. So I am.
 <<cam_target mainCam Sam>>
 <<wait 1>>
 <<cam_target mainCam Julia>>
 <<wait 1>>
 <<cam_target mainCam Sam>>
-Sam: Just. Fine. Whatever, get home safe I guess I dont care.
+Sam: Fine. Whatever, get home safe I guess I don't care.
 Cherry: Hey if you two are getting an uber can I-
-Julia: Fuck off Cherry.
+Julia: Fuck off, Cherry.
 <<smash_cut fg>>
 Julia and Charlie left shortly afterwards.
 You felt pretty awkward leaving right after them, so you spent the night on Sam's couch.
@@ -160,7 +161,7 @@ They left through the kitchen to the garden, locking the door behind them as you
 As you come in, Julia and Charlie are in the living room having a talk, initially ignoring you.
 Cherry: Uhm, so-
 <<cam_target mainCam Julia>>
-Julia: Whatever you're gonna say we dont care, we're having a talk here.
+Julia: Whatever you're gonna say we don't care, we're having a talk here.
 Julia: Go back upstairs we called an uber anyways it'll be here soon.
 <<cam_target mainCam Cherry>>
 Cherry: How uh, soon are we talking?
@@ -171,12 +172,11 @@ Cherry: No. No I cant Julia you need to get away from the door please okay just-
 <<cam_target mainCam Julia>>
 Julia: Are you trying to be a creep here? No we're leaving and nothing you're gonna say is changing that okay?
 <<mid_act_4>>
-You dont need to say anything however. Given Sam barges right through the front door as they finish talking.
+You don't need to say anything however, as Sam barges through the door as Julia finishes up.
 Sam: Julia!
 <<smash_cut fg>>
 In both their hands, Sam is holding an old pickaxe.
-Before anyone can even react or berate them again, it's swung against Sam's head, throwing her against the floor immidiately.
-She dosent get up.
-No one left the house for a while.
+Before anyone can even react or berate them again, it's swung against Julia's head, throwing her against the floor immidiately.
+She dosen't get up.
 You horribly, terribly messed up tonight.
 ===
