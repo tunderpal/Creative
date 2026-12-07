@@ -75,12 +75,12 @@ Julia: <i>Sigh.</i> Just. God this is so embarrassing...
 	Julia: I'm-
 	Cherry: The dude was a total weirdo to all of us and kept pushing things way too far I don't-
 	Cherry: What did you even see in him? Come on you're better than that surely.
+	Julia: I thought, you'd... You'd understand I- I don't-
 	She struggles for words, eventually just staying slumped and unresponsive to you.
-	You'd better keep Charlie distracted till she calms down or you'll have three people mad at you.
 	<<end_text>>
 	<<finishJ2 Cherry>>
 <<else>>
-<i>She's avoiding nay eye contact.
+<i>She's avoiding any eye contact.
 <<endonce>>
 ===
 
