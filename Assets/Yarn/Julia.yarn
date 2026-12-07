@@ -27,7 +27,7 @@ title: Julia11
 ---
 Julia: <i>You show her the half empty pack of cigarettes, which she swipes before you can finish giving her them.</i>
 Julia: Finally fuck thank you I needed these.
-<i>She pulls out a lighter and starts smoking.</i>
+<i>She pulls out a lighter and starts smoking.
 Cherry: You sure you're good to smoke inside?
 Julia: See if I care, I was gonna die without this. I'll put it out outside at least.
 <<finishJ>>
@@ -148,7 +148,7 @@ Cherry: Nope! No need I'm doing, fine right now. And I'm sure the others are too
 Charlie: Give them, space? Is she okay?? Cherry what did you do you need to move so I can go-
 Just as they're about to budge past, Sam comes downstairs, again.
 <<cam_target mainCam Sam>>
-Sam: Im sorry am I interrupting here? The hell are you doing in my kitchen standing like that?
+Sam: I'm sorry am I interrupting here? The hell are you doing in my kitchen standing like that?
 Charlie: Can you get Cherry to move she's being super weird and not letting my past for zero reason??
 <i>Sam just stares blankly at the both of you for a second.
 Sam: Cherry can you move I need to speak to Julia, now.

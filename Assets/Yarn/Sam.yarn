@@ -181,7 +181,7 @@ Sam: This is fucking stupid Cherry why did you make me do this.
 Cherry: Because I thought you were gonna be sincere for once? All you've done is be an ass tonight so-
 <<cam_target mainCam Julia>>
 Julia: Hold. What do you mean my 'boyfriend', are you trying to say me and Weasel were dating? Ew no you creep.
-Julia: Whatever pity plan you have here, right. Cut it out okay? I don't need to hear about whatever you have going on anymore tonight im tired and just want to go home. So I am.
+Julia: Whatever pity plan you have here, right. Cut it out, okay? I don't need to hear about whatever you have going on anymore tonight I'm tired and just want to go home. So I am.
 <<cam_target mainCam Sam>>
 <<wait 1>>
 <<cam_target mainCam Julia>>
