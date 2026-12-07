@@ -28,7 +28,7 @@ Charlie: Sorry?! Am I not allowed to panic over how we just KILLED someone??
 Julia: Us? Girl no, it was all her doing come on.
 <<cam_target mainCam Sam>>
 Sam: Oh ALL me? And who's idea was it to go out for a ride again? 
-Sam: Wasn't for you maybe he's still be lying on the couch half drunk.
+Sam: Wasn't for you maybe he'd still be lying on the couch there.
 <<cam_target mainCam Cherry>>
 Julia: Excuse me?? This was all your idea from the start you cunt!
 Charlie: Come on we don't need to keep shouting can we just-
@@ -79,19 +79,15 @@ Cherry: I mean, probably but, how can you tell Julia diddn't see anything back?
 Sam: The girl that hates everyone around her?
 Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways.
 -> That works when you're having a spat, but-
-    Cherry: Killing someone?? Infront of all of us?? Any chance of 'we can do it after' is just gone! You cut if off forever!
-    Cherry: Infact I don't even care how weird Weasel was, you arent in their relationsip. You arent either of them. You need to own up properly.
-    Cherry: For once.
-    Sam: ...
-    Cherry: Sam you gotta none of us are telling anyone about this anyways we already swore to that.
-    Cherry: Just. Apologise to Julia. Dosen't matter what happens after.
+    Cherry: Killing someone's partner? Thats not 'doing someone a favour' or anything.
+    Cherry: Weasels gone specifically because of you and you need to own up to it.
+    Sam: Oh come on, you were defending all the crap I did what, 5 minutes ago?
+    Sam: Did something happen in your brain? You come out here just to fence sit on and off?
+    Sam: If you're gonna sit here and lecture me about this then bug off.
     <<wait 1>>
-    Sam: You're going with me, we're both up here cause you make a stink so.
-    Cherry: Yeah yeah, fine. As long as you do it at least.
-    <<finishS1 Cherry>>
-    <<end_text>>
--> I, I mean i guess...
-    Sam: Think, right. We basically did a favour getting her out of that right?
+    <<jump Sam21>>
+-> I mean, I guess...
+    Sam: Just think. We basically did a favour getting her out of that right?
     Sam: I don't wanna imagine how he would've treated her when we weren't watching, do you?
     Sam: So, we can see this as us just, 'helping a friend', right?
     Cherry: I... I don't-
@@ -102,13 +98,62 @@ Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways
     Sam: The whole idea of making that, I don't. I don't trust it a single bit.
     Sam: If Julia hates us. She's gonna narc on us first chance she gets.
     Sam: We need to get rid of her, Cherry. Both of us.
-    Your gut churns at the thought of seeing something like that, again.
+    <i>Your gut churns at the thought of seeing something like that, again.
     Cherry: S- Sam I don't, know if I can-
     Cherry: I...
     Sam: Look, you don't need to do anything. All I want is for you to distract Julia for me, got it?
     Sam: I'll sort it all out myself. Already did it once tonight whats another? Right?
     <<finishS2 Cherry>>
     <<end_text>>
+===
+
+title: Sam21
+---
+Sam: Or. If you're gonna stay.
+Sam: Then make you could try make it worth my while.
+Cherry: If you're going to try get me to kill someone again-
+Sam: Oh am I that obvious? Come on it'll be fun!
+Cherry: Fun?? This is FUN to you?
+Cherry: Do you even realise how much trauma you managed to give to people here tonight?
+Cherry: You think they're ever going to even LIKE you after this?
+<<wait 1>>
+Sam: You're right, you know.
+Sam: This <i>is</i> the last chance I'll have to sort things out.
+Cherry: No, I diddnt mean it like-
+Sam: Come on you've helped out before tonight, way more than anyone else.
+Sam: We've already done one murder tonight together havent we?
+Cherry: No- That was you what are you-
+Sam: How about, you help me with another? To settle a little something?
+-> You, need me to...
+    Sam: I need <i>you</i>, to help me distract Julia and Charlie.
+    Sam: Obviously they cant leave they're, you know, gonna rat us out obviously.
+    Cherry: But, we did take the pact, diddn't we?
+    Sam: Oh sure <i>we</i> did, but what can we say about them?
+    Sam: I bet they're planning to leave and while we're still here sick the pigs on us.
+    Sam: You get where im going here dont you?
+    Cherry: Who... What are you even gonna...
+    Sam: Simple! And look I don't want you getting involved any more you've been through so much tonight.
+    Sam: All I want you to do, distract Julia specifically for a sec can you?
+    Sam: I'll go fetch favourite tool from my shed, and we can sort this out!
+    Cherry: So, whatcha say?
+    -> I'll help
+        Sam: Ah dosen't matter I see that look on your face, lets do this.
+        <<finishS2 Cherry>>
+    -> I'm not doing this
+        Sam: Ah dosen't matter I see that look on your face, lets do this.
+        <<finishS2 Cherry>>
+-> No. No no no.
+    Cherry: You're not getting me to kill a SINGLE other person.
+    Cherry: I've had it, with you pushing me around.
+    Cherry: If you want to treat tonight like your 'last chance, you're doing it proper.
+    Sam: Excuse me?
+    Cherry: If you dont go downstairs and show even a little remorse for all this, you know what?
+    Cherry: Maybe, I'll just rat your ass out myself, what then huh?
+    <i>The two of you stare at eachother down for what feels like minutes.
+    <i>Eventually, they let out a beloathed sigh.
+    Sam: Fine, but if shit goes wrong im blaming it all on you, got it?
+    Cherry: Works for me.
+    <<finishS1 Cherry>>
 ===
 
 

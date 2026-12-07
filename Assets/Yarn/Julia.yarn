@@ -12,7 +12,7 @@ Julia: <i>She's frantically running her pockets, trying to find something</i>
 -> So... How are you holding up?
 	Julia: Oh my god shut up I'm not your kid okay, cant think proper and charlie's having another breakdown does it LOOK like im having a good time??
 	Cherry: Do you need anything then I can go-
-	Julia: Unless you can find a spare pakc of sigs anywhere then you're useless right now, get lost.
+	Julia: Unless you can find a spare pack of cigs anywhere then you're useless right now, get lost.
 	(Better try find some then.)
 	<<end_text>>
 <<else>>
@@ -29,7 +29,7 @@ Julia: <i>You show her the half empty pack of cigarettes, which she swipes befor
 Julia: Finally fuck thank you I needed these.
 <i>She pulls out a lighter and starts smoking.</i>
 Cherry: You sure you're good to smoke inside?
-Julia: See if I care I was gonna die without this, I'll put it outside at least.
+Julia: See if I care, I was gonna die without this. I'll put it out outside at least.
 <<finishJ>>
 <<end_text>>
 ===
@@ -48,7 +48,7 @@ Cherry: All you've done after earlier is just, scream at them while-
 Julia: Oh so its my issue I have emotions is it? Am I supposed to just not blame anyone for what happened?
 Julia: Just, sit here, and let my brain fester about watching someone kill my future partner and scream at all of us and-
 Cherry: Wait hold on a sec, your partner?
-Cherry: Diddn't know you were dating anyone I thought you were single?
+Cherry: Didn't know you were dating anyone I thought you were single?
 <i>She staggers a little, before letting out a strained groan
 Julia: It's just. Weasel. Me and him were gonna start dating at a point and now that, now that he's gone. Now that Sam decided to kill him..
 Julia: I cant... I'll never know how that would've went...

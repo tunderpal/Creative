@@ -23,14 +23,6 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     -> No 
         <i>You awkwardly look around, waiting for a moment to back off as Julia gives you a judgemental stare.
         <<end_text>>
-    -> Make monkey noises instead.
-        <i>You start making monkey noises infront of Charlie.
-        <i>They just stare at you, confused at first. But they've clearly calmed down.
-        Cherry: There, still panicking?
-        Charlie: I... I'm not sure?? I feel better I guess but what was that??
-        Cherry: Learned it from a friend, helps snap people out of that state.
-        Charlie: I, okay??????
-        <<end_text>>
 -> Hey. He's gone now okay? Whats dones done.
     Charlie: How- How can you say something like that with a straight face... We just watched- took PART in mudering someone??? Are you not even a LITTLE bit-
     Cherry: You think im not scared too?? I had to pull the branch down while listening to Weasel beg us not to that while time I cant stop thinking about it for a SECOND.
@@ -52,7 +44,7 @@ title: Charlie20
 <<once>>
 <i>They're sitting on the bunker by the fridge drinking an Irn Bru.
 Charlie: Do you uh... Want one?
-Cherry: No im, okay. Not super thirsty...
+Cherry: No, I'm, okay. Not super thirsty.
 Charlie: I mean you were shouting quite a bit so-
 Cherry: No seriously its okay, how are you feeling?
 Charlie: You know how I am with everyone here arguing I just needed to get some space for a second...
