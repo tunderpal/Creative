@@ -14,6 +14,7 @@ Julia: <i>She's frantically running her pockets, trying to find something</i>
 	Cherry: Do you need anything then I can go-
 	Julia: Unless you can find a spare pack of cigs anywhere then you're useless right now, get lost.
 	(Better try find some then.)
+	<<can_pick newport newport>>
 	<<end_text Cherry>>
 <<else>>
 Julia: <i>She's digging deeper into her bag, still looking.</i>

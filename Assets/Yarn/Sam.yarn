@@ -218,7 +218,7 @@ Julia: Why does that matter in the slightest? You arent hitching us I only booke
 Cherry: No. No I cant Julia you need to get away from the door please okay just-
 <<cam_target mainCam Julia>>
 Julia: Are you trying to be a creep here? No we're leaving and nothing you're gonna say is changing that okay?
-<<mid_act_4>>
+<<mid_act_4 gameManager>>
 <i>You don't need to say anything however, as Sam barges through the door as Julia finishes up.
 Sam: Julia!
 <<smash_cut fg>>

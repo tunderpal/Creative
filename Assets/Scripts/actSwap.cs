@@ -172,7 +172,7 @@ public class actSwap : MonoBehaviour
         S.transform.localScale = new Vector3(-4, 4, 0);
         C.transform.position = new Vector3(1f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(4, 4, 0);
-        J.transform.position = new Vector3(-3.5f, 5.1f, 0.0f);
+        J.transform.position = new Vector3(-0.5f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(4, 4, 0);
         dialogue.StartDialogue("Sam40");
     }
