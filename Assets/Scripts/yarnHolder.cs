@@ -4,15 +4,15 @@ using Yarn.Unity;
 public class yarnHolder : MonoBehaviour
 {
     public DialogueRunner dialogue;
-    private string collideName;
-    public static bool locked = true;
-    public static bool canLock;
+    public string collideName;
+    public bool locked = true;
+    public bool canLock;
     public int countJ = 10;
-    public static bool actJ = false;
+    public bool actJ = false;
     public int countC = 10;
-    public static bool actC = false;
+    public bool actC = false;
     public int countS = 10;
-    public static bool actS = false;
+    public bool actS = false;
     public int counter;
     public int actCounter = 1;
 
@@ -28,7 +28,7 @@ public class yarnHolder : MonoBehaviour
     }
 
     [YarnCommand("end_text")]
-    public static void Interact()
+    public void Interact()
     {
         locked = false;
         Debug.Log("Scene over");
@@ -42,13 +42,13 @@ public class yarnHolder : MonoBehaviour
     }
 
     [YarnCommand("finishJ")]
-    public static void J()
+    public void J()
     {
         actJ = true;
     }
 
     [YarnCommand("finishS")]
-    public static void S()
+    public void S()
     {
         actS = true;
     }
@@ -83,7 +83,7 @@ public class yarnHolder : MonoBehaviour
     }
 
     [YarnCommand("finishC")]
-    public static void C()
+    public void C()
     {
         actC = true;
     }
@@ -165,6 +165,10 @@ public class yarnHolder : MonoBehaviour
 
     private void OnTriggerExit2D(Collider2D collision)
     {
-        canLock = false;
+        if (collision.gameObject.tag == "Char")
+        {
+            canLock = false;
+            collideName = "";
+        }
     }
 }

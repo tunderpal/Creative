@@ -3,13 +3,13 @@ position: -72,-204
 ---
 <<once>>
 <i>They stand there, mumbling things to themself while pacing.
-<<end_text>>
+<<end_text Cherry>>
 <<else>>
 => Sam: It's over, okay. He deserved it.
 => Sam: ...
 => Sam: Is Charlie going to shut up ever...
 => Sam: <i>They look at you for a moment, then glance away again.</i>
-<<end_text>>
+<<end_text Cherry>>
 <<endonce>>
 ===
 
@@ -45,7 +45,7 @@ Julia: Not now Charlie we're talking.
     <i>Sam stared blankly at the group, darting between everyone as if to say something, until she gives up and storms back upstairs.
     <<cam_target mainCam Cherry>>
     <<act_2_jul gameManager>>
-    <<end_text>>
+    <<end_text Cherry>>
 -> Okay look, at some point we all need to take responsibility for what we did-
     Julia: 'Scuse me, this was your and Sam's idea, you actually partook in something for once.
     Julia: All we were doing, was trying to comfort eachother for the moment.
@@ -54,7 +54,7 @@ Julia: Not now Charlie we're talking.
     Julia: For once I actually thought you'd stand up for something.
     <<cam_target mainCam Cherry>>
     <<act_2_sam gameManager>>
-    <<end_text>>
+    <<end_text Cherry>>
 ===
 
 
@@ -104,7 +104,7 @@ Sam: Come on, nothing was gonna come of that. We both know he was a wimp anyways
     Sam: Look, you don't need to do anything. All I want is for you to distract Julia for me, got it?
     Sam: I'll sort it all out myself. Already did it once tonight whats another? Right?
     <<finishS2 Cherry>>
-    <<end_text>>
+    <<end_text Cherry>>
 ===
 
 title: Sam21

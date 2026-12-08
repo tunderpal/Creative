@@ -8,16 +8,16 @@ Julia: <i>She's frantically running her pockets, trying to find something</i>
 	Julia: Get lost.
 	(Maybe finding those would help out.)
 	<<can_pick newport newport>>
-	<<end_text>>
+	<<end_text Cherry>>
 -> So... How are you holding up?
 	Julia: Oh my god shut up I'm not your kid okay, cant think proper and charlie's having another breakdown does it LOOK like im having a good time??
 	Cherry: Do you need anything then I can go-
 	Julia: Unless you can find a spare pack of cigs anywhere then you're useless right now, get lost.
 	(Better try find some then.)
-	<<end_text>>
+	<<end_text Cherry>>
 <<else>>
 Julia: <i>She's digging deeper into her bag, still looking.</i>
-<<end_text>>
+<<end_text Cherry>>
 <<endonce>>
 ===
 
@@ -30,8 +30,8 @@ Julia: Finally fuck thank you I needed these.
 <i>She pulls out a lighter and starts smoking.
 Cherry: You sure you're good to smoke inside?
 Julia: See if I care, I was gonna die without this. I'll put it out outside at least.
-<<finishJ>>
-<<end_text>>
+<<finishJ Cherry>>
+<<end_text Cherry>>
 ===
 title: Julia20
 position: 16,184
@@ -67,7 +67,7 @@ Julia: <i>Sigh.</i> Just. God this is so embarrassing...
 	Julia: Plus, im tired of lounging in this dump. You good booking an uber while I check on charlie?
 	Cherry: Oh sure, we're splitting this though to the station.
 	Julia: Yeah yeah, I'll send it when im home.
-	<<end_text>>
+	<<end_text Cherry>>
 	<<finishJ1 Cherry>>
 -> Mock her.
 	Cherry: I'm sorry, Weasel??
@@ -77,11 +77,12 @@ Julia: <i>Sigh.</i> Just. God this is so embarrassing...
 	Cherry: What did you even see in him? Come on you're better than that surely.
 	Julia: I thought, you'd... You'd understand I- I don't-
 	She struggles for words, eventually just staying slumped and unresponsive to you.
-	<<end_text>>
+	<<end_text Cherry>>
 	<<finishJ2 Cherry>>
 <<else>>
 <i>She's avoiding any eye contact.
 <<endonce>>
+<<end_text Cherry>>
 ===
 
 

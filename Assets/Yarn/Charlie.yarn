@@ -1,7 +1,7 @@
 ﻿title: Charlie00
 ---
 Everyone's settled in inside now it seems, you'd better check up on them.
-<<end_text>>
+<<end_text Cherry>>
 ===
 
 
@@ -19,21 +19,21 @@ Charlie: Oh my god we... He's still out there somewhere isnt he?? What if he's s
     -> Yes
         <i>You give her a small hug, it seemed to calm her down a little.
         Charlie: <i>Sniff</i> Thanks...
-        <<end_text>>
+        <<end_text Cherry>>
     -> No 
         <i>You awkwardly look around, waiting for a moment to back off as Julia gives you a judgemental stare.
-        <<end_text>>
+        <<end_text Cherry>>
 -> Hey. He's gone now okay? Whats dones done.
     Charlie: How- How can you say something like that with a straight face... We just watched- took PART in mudering someone??? Are you not even a LITTLE bit-
     Cherry: You think im not scared too?? I had to pull the branch down while listening to Weasel beg us not to that while time I cant stop thinking about it for a SECOND.
     Cherry: But its done. We can't get him back, so we have to move on.
     Charlie: <i>She looks at you, not panicking anymore but more frightened.</i>
     Charlie: Get away from me right now.
-    <<end_text>>
-<<finishC>>
+    <<end_text Cherry>>
+<<finishC Cherry>>
 <<else>>
 <i>They're pacing around, trying to keep composure.
-<<end_text>>
+<<end_text Cherry>>
 <<endonce>>
 ===
 
@@ -54,5 +54,6 @@ Charlie: Okay, thank you.
 <<else>>
 She's still drinking her Irn Bru.
 Just noticed its cheesecake flavour, ew...
+<<end_text Cherry>>
 <<endonce>>
 ===

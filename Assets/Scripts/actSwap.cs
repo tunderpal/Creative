@@ -10,9 +10,10 @@ public class actSwap : MonoBehaviour
     public DialogueRunner dialogue;
 
     fade fadeCall;
-    yarnHolder yarn;
+    characterMovement face;
     door door1Check;
     door door2Check;
+    yarnHolder yarn;
 
     public bool canQuit = false;
 
@@ -24,6 +25,7 @@ public class actSwap : MonoBehaviour
         S = GameObject.Find("Sam");
 
         fadeCall = GameObject.Find("fg").GetComponent<fade>();
+        face = GameObject.Find("Cherry").GetComponent<characterMovement>();
         yarn = GameObject.Find("Cherry").GetComponent<yarnHolder>();
         door1Check = GameObject.Find("Door1").GetComponent<door>();
         door2Check = GameObject.Find("Door2").GetComponent<door>();
@@ -44,8 +46,9 @@ public class actSwap : MonoBehaviour
 
     public void StartAct2()
     {
-        yarnHolder.locked = true;
+        yarn.locked = true;
         fadeCall.forceFade = true;
+        face.isRight = false;
         player.transform.position = new Vector3(-7.2f, 5.18f, 0);
         player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(-11.0f, 5.1f, 0.0f);
@@ -65,7 +68,7 @@ public class actSwap : MonoBehaviour
         player.transform.position = new Vector3(-11f, 5.2f, 0);
         player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
-        C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
+        C.transform.position = new Vector3(-18.85f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(4, 4, 0);
         J.transform.position = new Vector3(-3f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(-4, 4, 0);
@@ -82,7 +85,7 @@ public class actSwap : MonoBehaviour
         player.transform.position = new Vector3(-20.5f, 10.2f, 0);
         player.transform.localScale = new Vector3(4, 4, 0);
         S.transform.position = new Vector3(5f, 10f, 0.0f);
-        C.transform.position = new Vector3(-20f, 5.1f, 0.0f);
+        C.transform.position = new Vector3(-18.85f, 5.1f, 0.0f);
         C.transform.localScale = new Vector3(-4, 4, 0);
         J.transform.position = new Vector3(3f, 5.1f, 0.0f);
         J.transform.localScale = new Vector3(-4, 4, 0);
@@ -92,7 +95,7 @@ public class actSwap : MonoBehaviour
     {
         // julia good act
         Debug.Log("Werp");
-        yarnHolder.locked = true;
+        yarn.locked = true;
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(0f, 5.1f, 0);
@@ -119,7 +122,7 @@ public class actSwap : MonoBehaviour
     {
         // julia bad act
         Debug.Log("Herp");
-        yarnHolder.locked = true;
+        yarn.locked = true;
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-15.5f, 5.1f, 0);
@@ -142,7 +145,7 @@ public class actSwap : MonoBehaviour
     {
         // sam good act
         Debug.Log("Merp");
-        yarnHolder.locked = true;
+        yarn.locked = true;
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-15f, 5.1f, 0);
@@ -160,7 +163,7 @@ public class actSwap : MonoBehaviour
     {
         // sam bad act
         Debug.Log("Gerp");
-        yarnHolder.locked = true;
+        yarn.locked = true;
 
         fadeCall.forceFade = true;
         player.transform.position = new Vector3(-2f, 5.1f, 0);

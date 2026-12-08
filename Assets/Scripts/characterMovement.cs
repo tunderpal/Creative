@@ -7,7 +7,7 @@ public class characterMovement : MonoBehaviour
 
     public bool isRight;
     public float horizontal;
-    yarnHolder locking;
+    yarnHolder yarn;
 
     [Header("Rigidbodys")]
     private Rigidbody2D rb;
@@ -16,14 +16,13 @@ public class characterMovement : MonoBehaviour
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
-        locking = GameObject.Find("Cherry").GetComponent<yarnHolder>();
-
+        yarn = GameObject.Find("Cherry").GetComponent<yarnHolder>();
     }
 
     // Update is called once per frame
     void Update()
     {
-        if (!yarnHolder.locked)
+        if (!yarn.locked)
         {
             horizontal = Input.GetAxisRaw("Horizontal");
             Flip();
@@ -32,7 +31,7 @@ public class characterMovement : MonoBehaviour
 
     public void FixedUpdate()
     {
-        if (!yarnHolder.locked)
+        if (!yarn.locked)
         {
             float moveInput = Input.GetAxis("Horizontal");
             rb.linearVelocity = new Vector2(moveInput * speed, rb.linearVelocity.y);
