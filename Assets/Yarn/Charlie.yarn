@@ -51,6 +51,7 @@ Charlie: You know how I am with everyone here arguing I just needed to get some 
 Charlie: By the way do you know if uh, Julie is doing okay?
 Chery: Im sure she's doing okay, but i'll go check up on her alright?
 Charlie: Okay, thank you.
+<<end_text Cherry>>
 <<else>>
 She's still drinking her Irn Bru.
 Just noticed its cheesecake flavour, ew...
