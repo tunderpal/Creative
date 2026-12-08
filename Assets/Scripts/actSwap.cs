@@ -1,7 +1,5 @@
 using UnityEngine;
-using Yarn;
 using Yarn.Unity;
-using static UnityEditor.Experimental.AssetDatabaseExperimental.AssetDatabaseCounters;
 
 public class actSwap : MonoBehaviour
 {

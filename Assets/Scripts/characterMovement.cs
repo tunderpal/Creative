@@ -1,6 +1,4 @@
-using Unity.VisualScripting;
 using UnityEngine;
-using Yarn.Unity.Editor;
 
 public class characterMovement : MonoBehaviour
 {

@@ -1,7 +1,4 @@
-using System.Threading;
-using UnityEditorInternal;
 using UnityEngine;
-using UnityEngine.UIElements;
 using Yarn.Unity;
 
 public class yarnHolder : MonoBehaviour
