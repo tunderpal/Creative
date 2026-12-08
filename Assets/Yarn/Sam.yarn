@@ -195,6 +195,8 @@ Julia and Charlie left shortly afterwards.
 You felt pretty awkward leaving right after them, so you spent the night on Sam's couch.
 Neither of you talked afterwards and you left in the morning.
 You diddn't do much tonight, but no one else died at least.
+<<game_close gameManager>>
+Press Q to quit.
 ===
 
 
@@ -224,4 +226,6 @@ In both their hands, Sam is holding an old pickaxe.
 Before anyone can even react or berate them again, it's swung against Julia's head, throwing her against the floor immidiately.
 She dosen't get up.
 You horribly, terribly messed up tonight.
+<<game_close gameManager>>
+Press Q to quit.
 ===

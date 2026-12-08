@@ -128,6 +128,8 @@ On the way home, Julia explains everything to Charlie, who felt pretty left out 
 You sat in the front, giving on and off stares to the driver as he kept asking odd questions. He seemed nice though.
 Eventually, you made it home, got into bed, and immidiately fell asleep. Too much had happened today.
 You did good tonight.
+<<game_close gameManager>>
+Press Q to quit.
 ===
 
 
@@ -162,10 +164,14 @@ Sam: Cause I'll do that if you don't move.
 		Lying on the floor you can hear the two of them stumble over to Julia, one sounding more worried than the other.
 		As you get up you can vaguely hear Charlie from your ears ringing, is she talking about you? She sounds mad for once.
 		You screwed up tonight.
-	-> Sigh. Okay fine.
+		<<game_close gameManager>>
+		Press Q to quit.
+	-> Okay. fine.
 		<<smash_cut fg>>
 		You begrudgingly step aside, letting the two check up on Julia.
 		As time goes on, Charlie sounds more and more angry, mainly at you.
 		Eventually they storm over and punches you themself.
 		You screwed up tonight.
+		<<game_close gameManager>>
+		Press Q to quit.
 ===

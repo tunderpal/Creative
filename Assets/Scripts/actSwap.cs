@@ -14,6 +14,8 @@ public class actSwap : MonoBehaviour
     door door1Check;
     door door2Check;
 
+    public bool canQuit = false;
+
     public void Start()
     {
         player = GameObject.Find("Cherry");
@@ -25,6 +27,19 @@ public class actSwap : MonoBehaviour
         yarn = GameObject.Find("Cherry").GetComponent<yarnHolder>();
         door1Check = GameObject.Find("Door1").GetComponent<door>();
         door2Check = GameObject.Find("Door2").GetComponent<door>();
+    }
+
+    public void Update()
+    {
+        if (canQuit == true)
+        {
+            if (Input.GetKey(KeyCode.Q))
+            {
+                Application.Quit();
+                Debug.Log("quit");
+            }
+            
+        }
     }
 
     public void StartAct2()
@@ -167,5 +182,11 @@ public class actSwap : MonoBehaviour
         S.transform.localScale = new Vector3(4, 4, 0);
         S.transform.localScale = new Vector3(-4, 4, 0);
         C.transform.localScale = new Vector3(4, 4, 0);
+    }
+
+    [YarnCommand("game_close")]
+    public void Quit()
+    {
+        canQuit = true;
     }
 }
